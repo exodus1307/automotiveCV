@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="de" data-theme="light" data-palette="sky">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111a24">
+    <meta name="description" content="M. Eng. Semen Brik – Teamleiter Product Engineering Air Vent und technischer Projektleiter mit Erfahrung in internationaler Automotive-Entwicklung, Produktsicherheit und Führung." data-i18n-content="page_description">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="M. Eng. Semen Brik — Automotive Engineering & Leadership" data-i18n-content="og_title">
+    <meta property="og:description" content="Komplexe Fahrzeugentwicklung. Klar geführt. Verlässlich umgesetzt." data-i18n-content="og_description">
+    <title data-i18n="page_title">M. Eng. Semen Brik — Automotive Engineering &amp; Leadership</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip_link">Zum Inhalt springen</a>
+
+    <header class="site-header">
+      <div class="header-flow">
+        <div class="wordmark">
+          <a class="wordmark-mark" href="#start" aria-label="M. Eng. Semen Brik – Startseite" data-i18n-aria-label="aria_logo_home"><img class="wordmark-photo" src="assets/semen-brik-profile.jpg" alt="" aria-hidden="true"></a>
+          <a class="wordmark-name" href="#start">M. Eng. Semen Brik <small data-i18n="wordmark_tagline">AUTOMOTIVE</small></a>
+        </div>
+        <nav class="navigation" id="primary-navigation" aria-label="Hauptnavigation" data-i18n-aria-label="aria_primary_navigation">
+          <a href="#profil"><span class="flow-node" aria-hidden="true"></span><span data-i18n="nav_profile">Profil</span></a>
+          <a href="#kompetenzen"><span class="flow-node" aria-hidden="true"></span><span data-i18n="nav_expertise">Kompetenzen</span></a>
+          <a href="#laufbahn"><span class="flow-node" aria-hidden="true"></span><span data-i18n="nav_career">Laufbahn</span></a>
+          <a href="#stimmen"><span class="flow-node" aria-hidden="true"></span><span data-i18n="nav_testimonials">Stimmen</span></a>
+          <a class="nav-contact" href="#kontakt"><span class="flow-node" aria-hidden="true"></span><span data-i18n="nav_contact">Kontakt</span><span class="nav-arrow" aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+      <div class="header-actions">
+        <div class="language-switcher" aria-label="Sprache auswählen" data-i18n-aria-label="ui_language">
+          <label class="sr-only" for="language-select" data-i18n="ui_language">Sprache auswählen</label>
+          <button id="language-select" class="language-select" type="button" aria-haspopup="listbox" aria-expanded="false">
+            <span class="language-current">
+              <span class="country-flag flag-de" aria-hidden="true"></span>
+              <span class="language-code">DE</span>
+            </span>
+          </button>
+          <div class="language-menu" role="listbox" aria-label="Sprache auswählen" data-i18n-aria-label="ui_language" hidden>
+            <button type="button" class="language-option" role="option" data-language="de" aria-selected="true"><span class="country-flag flag-de" aria-hidden="true"></span><span>DE</span></button>
+            <button type="button" class="language-option" role="option" data-language="en" aria-selected="false"><span class="country-flag flag-gb" aria-hidden="true"></span><span>EN</span></button>
+            <button type="button" class="language-option" role="option" data-language="ru" aria-selected="false"><span class="country-flag flag-ru" aria-hidden="true"></span><span>RU</span></button>
+          </div>
+        </div>
+        <div class="palette-switcher" aria-label="Akzentfarbe auswählen" data-i18n-aria-label="ui_palette">
+          <label class="sr-only" for="palette-select" data-i18n="ui_palette">Akzentfarbe auswählen</label>
+          <select id="palette-select" class="palette-select" title="Akzentfarbe auswählen" data-i18n-title="ui_palette">
+            <option value="amber" data-i18n="palette_amber">Bernstein</option>
+            <option value="cobalt" data-i18n="palette_cobalt">Kobalt</option>
+            <option value="coral" data-i18n="palette_coral">Koralle</option>
+            <option value="crimson" data-i18n="palette_crimson">Karminrot</option>
+            <option value="cyan" data-i18n="palette_cyan">Cyan</option>
+            <option value="emerald" data-i18n="palette_emerald">Smaragdgrün</option>
+            <option value="forest" data-i18n="palette_forest">Waldgrün</option>
+            <option value="gold" data-i18n="palette_gold">Gold</option>
+            <option value="ice" data-i18n="palette_ice">Eisblau</option>
+            <option value="indigo" data-i18n="palette_indigo">Indigo</option>
+            <option value="lime" data-i18n="palette_lime">Limette</option>
+            <option value="magenta" data-i18n="palette_magenta">Magenta</option>
+            <option value="mint" data-i18n="palette_mint">Mintgrün</option>
+            <option value="olive" data-i18n="palette_olive">Olivgrün</option>
+            <option value="orchid" data-i18n="palette_orchid">Orchidee</option>
+            <option value="rose" data-i18n="palette_rose">Rosé</option>
+            <option value="sky" selected data-i18n="palette_sky">Himmelblau</option>
+            <option value="tangerine" data-i18n="palette_tangerine">Mandarine</option>
+            <option value="teal" data-i18n="palette_teal">Petrol</option>
+            <option value="violet" data-i18n="palette_violet">Violett</option>
+          </select>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Zum dunklen Design wechseln" aria-pressed="false" title="Design umschalten" data-i18n-aria-label="theme_to_dark" data-i18n-title="theme_toggle_title">
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">◐</span>
+          <span class="sr-only theme-toggle-label" data-i18n="theme_dark_label">Dunkles Design</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+          <span class="sr-only" data-i18n="menu_open">Navigation öffnen</span>
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="start" aria-labelledby="hero-title">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 id="hero-title" data-i18n="hero_title">Komplexe Entwicklung.<br><span>Klar geführt.</span></h1>
+            <p class="hero-intro" data-i18n="hero_intro">Ich bringe Menschen, Technik und internationale Projekte zusammen – vom ersten Konzept bis zum erfolgreichen Serienanlauf.</p>
+            <div class="hero-meta">
+              <a class="button button-primary" href="#kontakt"><span data-i18n="hero_button">Projekt besprechen</span> <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="#profil"><span data-i18n="hero_link">Mein Profil entdecken</span> <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+
+          <div class="hero-visual profile-visual">
+            <img class="profile-portrait" src="assets/semen-brik-profile.jpg" alt="Porträt von M. Eng. Semen Brik" data-i18n-alt="hero_portrait_alt">
+            <div class="portrait-overlay" aria-hidden="true"></div>
+            <div class="portrait-caption">
+              <span class="portrait-index" data-i18n="hero_profile_badge">PROFILE · AUTOMOTIVE</span>
+              <strong>M. Eng. Semen Brik</strong>
+              <span class="portrait-role" data-i18n="hero_profile_role">ENGINEERING LEADERSHIP · PRODUCT DEVELOPMENT</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="proof-bar" aria-label="Erfahrung in Zahlen" data-i18n-aria-label="aria_experience_statistics">
+        <div class="proof-inner">
+          <div class="proof-item"><strong data-counter="12"><span class="proof-counter-value">12</span><span>+</span></strong><span data-i18n="proof_1">Jahre Automotive-<br>Entwicklung</span></div>
+          <div class="proof-item"><strong data-counter="7"><span class="proof-counter-value">7</span><span>+</span></strong><span data-i18n="proof_2">OEM-Marken &amp;<br>Projekte</span></div>
+          <div class="proof-item"><strong data-counter="4"><span class="proof-counter-value">4</span></strong><span data-i18n="proof_3">Kulturkompetenzen<br>über Ländergrenzen</span></div>
+          <div class="proof-item"><strong data-counter="5"><span class="proof-counter-value">5</span></strong><span data-i18n="proof_4">Mitarbeitende<br>geführt</span></div>
+          <div class="proof-item"><strong data-counter="1"><span class="proof-counter-value">1</span></strong><span><a href="https://patents.google.com/patent/DE102021123956A1" target="_blank" rel="noopener noreferrer" data-i18n="proof_5">Patentanmeldung<br>DE102021123956A1</a></span></div>
+        </div>
+      </section>
+
+      <section class="section profile-section" id="profil" aria-labelledby="profile-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="profile_label">01 / PROFIL</p>
+          <h2 id="profile-title" data-i18n="profile_title">Technik verstehen.<br><span>Teams bewegen.</span></h2>
+        </div>
+        <div class="profile-content">
+          <p class="profile-lead" data-i18n="profile_lead">Ich bin <strong>M. Eng. Semen Brik</strong>, technischer Projektleiter und Teamleiter mit mehr als zwölf Jahren Erfahrung in der internationalen Automobilentwicklung.</p>
+          <p data-i18n="profile_text1">Bei Tier-1-Zulieferern und im OEM-Umfeld steuere ich anspruchsvolle Interieur-, Air-Vent-, Cockpit- und Frontend-Projekte – von der Akquise über die Entwicklung bis zum SOP. Dabei verbinde ich technische Tiefe in der Konstruktion mit klarer Projektführung, Produktsicherheit und einem Blick für das Wesentliche.</p>
+          <p data-i18n="profile_text2">Was mich auszeichnet: Ich schaffe Orientierung, wenn viele Disziplinen, Lieferanten und Standorte zusammenarbeiten müssen. So werden aus komplexen Anforderungen belastbare Lösungen – und aus internationalen Teams starke Ergebnisse.</p>
+          <div class="profile-tags" aria-label="Erfahrungsfelder" data-i18n-aria-label="aria_experience_areas">
+            <span data-i18n="profile_tag_acquisition">Tier-1 &amp; OEM</span><span data-i18n="profile_tag_sop">Akquise bis SOP</span><span data-i18n="profile_tag_leadership">Teamführung</span><span data-i18n="profile_tag_international">International</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="expertise-section" id="kompetenzen" aria-labelledby="expertise-title">
+        <div class="section section-inner">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="expertise_label">02 / KOMPETENZEN</p>
+            <h2 id="expertise-title" data-i18n="expertise_title">Entwicklung mit<br><span>Weitblick.</span></h2>
+          </div>
+          <div class="expertise-grid">
+            <article class="expertise-card">
+              <span class="card-number">01</span>
+              <img class="card-image" src="assets/skills/engineering.svg" width="64" height="48" alt="" aria-hidden="true">
+              <h3 data-i18n="expertise_card_1_title">Technische<br>Führung</h3>
+              <p data-i18n="expertise_card_1_text">Teams entwickeln, Kapazitäten steuern und Entscheidungen dort treffen, wo sie das Projekt voranbringen.</p>
+              <span class="card-detail" data-i18n="expertise_card_1_detail">TEAM LEADERSHIP · RESOURCE PLANNING · STAKEHOLDER MANAGEMENT</span>
+            </article>
+            <article class="expertise-card">
+              <span class="card-number">02</span>
+              <img class="card-image" src="assets/skills/product-design.svg" width="64" height="48" alt="" aria-hidden="true">
+              <h3 data-i18n="expertise_card_2_title">Produkt &amp;<br>Konstruktion</h3>
+              <p data-i18n="expertise_card_2_text">Systemverständnis und Konstruktionspraxis für Air Vent, Interieur, Cockpit und Frontend-Module.</p>
+              <span class="card-detail" data-i18n="expertise_card_2_detail">CATIA V5 · SIEMENS NX · GD&amp;T · DMU</span>
+            </article>
+            <article class="expertise-card">
+              <span class="card-number">03</span>
+              <img class="card-image" src="assets/skills/project-sop.svg" width="64" height="48" alt="" aria-hidden="true">
+              <h3 data-i18n="expertise_card_3_title">Projektsteuerung<br>&amp; SOP</h3>
+              <p data-i18n="expertise_card_3_text">Von der technischen Akquise über Reifegrad und Validierung bis zum robusten Serienanlauf.</p>
+              <span class="card-detail" data-i18n="expertise_card_3_detail">APQP · DVP&amp;R · PPAP · SOP</span>
+            </article>
+            <article class="expertise-card">
+              <span class="card-number">04</span>
+              <img class="card-image" src="assets/skills/quality-safety.svg" width="64" height="48" alt="" aria-hidden="true">
+              <h3 data-i18n="expertise_card_4_title">Produktsicherheit<br>&amp; Qualität</h3>
+              <p data-i18n="expertise_card_4_text">Risiken früh adressieren und Qualität entlang des Produktentstehungsprozesses konsequent absichern.</p>
+              <span class="card-detail" data-i18n="expertise_card_4_detail">PSCR · FMEA · 8D · Cp/Cpk</span>
+            </article>
+            <article class="expertise-card">
+              <span class="card-number">05</span>
+              <img class="card-image" src="assets/skills/international-team.svg" width="64" height="48" alt="" aria-hidden="true">
+              <h3 data-i18n="expertise_card_5_title">Internationale<br>Zusammenarbeit</h3>
+              <p data-i18n="expertise_card_5_text">Entwicklungsteams in Deutschland, China und Indien auf gemeinsame Ziele ausrichten.</p>
+              <span class="card-detail" data-i18n="expertise_card_5_detail">SUPPLIER MANAGEMENT · GLOBAL TEAMS · CUSTOMER INTERFACE</span>
+            </article>
+            <article class="expertise-card">
+              <span class="card-number">06</span>
+              <img class="card-image" src="assets/skills/customer-acquisition.svg" width="64" height="48" alt="" aria-hidden="true">
+              <h3 data-i18n="expertise_card_6_title">Akquise &amp;<br>Kundenmanagement</h3>
+              <p data-i18n="expertise_card_6_text">Kundenanforderungen in überzeugende Konzepte, belastbare Angebote und gewonnene Aufträge übersetzen.</p>
+              <span class="card-detail" data-i18n="expertise_card_6_detail">RFQ · COST ENGINEERING · DESIGN REVIEW</span>
+            </article>
+          </div>
+          <div class="component-blueprints">
+            <article class="component-blueprint js-reveal" aria-label="Röntgenansicht des Fahrzeuginnenraums" data-i18n-aria-label="blueprint_interior_aria">
+              <div class="blueprint-header">
+                <div><span class="blueprint-kicker" data-i18n="blueprint_kicker">KI · RÖNTGENANSICHT</span><h3 data-i18n="blueprint_interior">Interieur</h3></div>
+                <span class="blueprint-status"><i></i><span data-i18n="blueprint_status">ANALYSIERT</span></span>
+              </div>
+              <div class="blueprint-canvas">
+                <svg viewBox="0 0 600 300" role="img" aria-label="Röntgenansicht des Fahrzeuginnenraums" data-i18n-aria-label="blueprint_interior_aria">
+                  <defs>
+                    <pattern id="interior-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(56,189,248,.08)" stroke-width="1"/></pattern>
+                    <linearGradient id="interior-glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#173a53"/><stop offset="1" stop-color="#0d1b2b"/></linearGradient>
+                    <linearGradient id="interior-seat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b3449"/><stop offset="1" stop-color="#102236"/></linearGradient>
+                  </defs>
+                  <rect width="600" height="300" fill="url(#interior-grid)"/>
+                  <g fill="none" stroke="#aebbc1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M112 248V103q0-24 22-38l43-27q18-11 40-11h166q22 0 40 11l43 27q22 14 22 38v145q0 20-20 20H132q-20 0-20-20Z" fill="#0a1828"/>
+                    <path d="M150 91 182 59q12-12 30-12h176q18 0 30 12l32 32v125l-22 34H172l-22-34Z"/>
+                    <path d="M164 87h272M164 87v-8m272 8v-8M150 211h300"/>
+                    <path d="M172 99h256v20H172z" fill="#142a3e"/>
+                    <path d="M181 50 160 83m259-33 21 33M169 96v103m262-103v103"/>
+                    <path d="M154 126h14v57h-14m278-57h14v57h-14" fill="#102337"/>
+                    <path d="M158 139h8m-8 9h8m-8 9h8m262-18h8m-8 9h8m-8 9h8"/>
+                    <path d="M177 222h246M211 231h178"/>
+                  </g>
+                  <g stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M184 60q11-10 27-10h178q16 0 27 10l26 27H158l26-27Z" fill="url(#interior-glass)"/>
+                    <path d="M169 94h262v9H169z" fill="#17344a"/>
+                    <path d="M176 111h248v4H176z" fill="#0b1929"/>
+                    <path d="M196 102h35m138 0h35" fill="none"/>
+                    <path d="M215 133q0-7 8-7h34q8 0 8 8v56q0 8-8 8h-34q-8 0-8-8v-56Zm122 1q0-8 8-8h34q8 0 8 8v55q0 9-8 9h-34q-8 0-8-9v-55Z" fill="url(#interior-seat)"/>
+                    <path d="M218 159q21-9 44 0v22q0 8-8 8h-28q-8 0-8-8v-22Zm122 0q21-9 44 0v22q0 8-8 8h-28q-8 0-8-8v-22Z" fill="#19354b"/>
+                    <path d="M224 130h27q4 0 4 4v5h-35v-5q0-4 4-4Zm122 0h27q4 0 4 4v5h-35v-5q0-4 4-4Z" fill="#24435a"/>
+                    <path d="M277 117h46q6 0 6 6v81q0 6-6 6h-46q-6 0-6-6v-81q0-6 6-6Z" fill="#10273a"/>
+                    <path d="M280 124h40v15h-40z" fill="#173e57"/>
+                    <path d="M282 129h36m-36 5h24" fill="none"/>
+                    <path d="M284 150h32v39h-32z" fill="#142a3e"/>
+                    <path d="M294 158h12v10h-12zM294 177h12" fill="none"/>
+                    <circle cx="206" cy="132" r="21" fill="#0b1929"/>
+                    <circle cx="206" cy="132" r="14" fill="none"/>
+                    <path d="m197 143 9-7 9 7m-9-7v-14" fill="none"/>
+                    <path d="M195 218q0-7 8-7h77q8 0 8 8v27q0 8-8 8h-77q-8 0-8-8v-28Zm119 1q0-8 8-8h77q8 0 8 8v27q0 8-8 8h-77q-8 0-8-8v-27Z" fill="url(#interior-seat)"/>
+                    <path d="M201 229h81m-81 9h81m42-9h81m-81 9h81" fill="none" stroke="#8ea9ba" stroke-width="1.5"/>
+                    <path d="M218 214h41q5 0 5 5v4h-51v-4q0-5 5-5Zm119 0h41q5 0 5 5v4h-51v-4q0-5 5-5Z" fill="#24435a"/>
+                    <path d="M148 116h19m-19 76h19m267-76h19m-19 76h19" fill="none" stroke="#8ea9ba"/>
+                  </g>
+                  <g fill="#38bdf8" stroke="#07101f" stroke-width="4">
+                    <circle cx="213" cy="105" r="6"/><circle cx="300" cy="123" r="6"/>
+                    <circle cx="433" cy="187" r="6"/><circle cx="168" cy="188" r="6"/>
+                  </g>
+                </svg>
+                <div class="blueprint-scan" aria-hidden="true"></div>
+                <button class="blueprint-marker marker-interior-cockpit" type="button"><i></i><span data-i18n="component_cockpit">Cockpit</span></button>
+                <button class="blueprint-marker marker-interior-vent" type="button"><i></i><span data-i18n="component_air_vent">Air Vent</span></button>
+                <button class="blueprint-marker marker-interior-trim" type="button"><i></i><span data-i18n="component_interior">Interieur</span></button>
+              </div>
+            </article>
+            <article class="component-blueprint js-reveal" aria-label="Röntgenansicht der Fahrzeugaußenstruktur" data-i18n-aria-label="blueprint_exterior_aria">
+              <div class="blueprint-header">
+                <div><span class="blueprint-kicker" data-i18n="blueprint_kicker">KI · RÖNTGENANSICHT</span><h3 data-i18n="blueprint_exterior">Exterieur</h3></div>
+                <span class="blueprint-status"><i></i><span data-i18n="blueprint_status">ANALYSIERT</span></span>
+              </div>
+              <div class="blueprint-canvas">
+                <svg viewBox="0 0 600 300" role="img" aria-label="Röntgenansicht der Fahrzeugaußenstruktur" data-i18n-aria-label="blueprint_exterior_aria">
+                  <defs>
+                    <pattern id="exterior-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="rgba(56,189,248,.08)" stroke-width="1"/></pattern>
+                    <linearGradient id="exterior-glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1b435e"/><stop offset="1" stop-color="#102338"/></linearGradient>
+                    <linearGradient id="exterior-body" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#19364c"/><stop offset="1" stop-color="#0e1e30"/></linearGradient>
+                  </defs>
+                  <rect width="600" height="300" fill="url(#exterior-grid)"/>
+                  <g fill="none" stroke="#aebbc1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M300 37c-44 0-77 8-103 25l-56 40c-19 14-34 33-44 55l-28 48q-7 12 1 24l30 11 57 8 30-10h226l30 10 57-8 30-11q8-12 1-24l-28-48c-10-22-25-41-44-55l-56-40c-26-17-59-25-103-25Z" fill="url(#exterior-body)"/>
+                    <path d="M205 66q35-19 95-19t95 19l43 37-30 47H192l-30-47 43-37Z" fill="#0b1929"/>
+                    <path d="M218 69q30-14 82-14t82 14l32 31H186l32-31Z" fill="#13283b"/>
+                    <path d="M181 108h238l-11 38H192z" fill="url(#exterior-glass)"/>
+                    <path d="M181 108h238m-224 34 14-34m204 34-14-34"/>
+                    <path d="M182 153h236l42 19 24 39-41 19H157l-41-19 24-39 42-19Z" fill="#11253a"/>
+                    <path d="M194 150q106-25 212 0m-202 7q96-17 192 0"/>
+                    <path d="M124 165q32-17 71-15l29 12-23 23h-80l-12-8 15-12Zm352 0q-32-17-71-15l-29 12 23 23h80l12-8-15-12Z" fill="#142d42"/>
+                    <path d="M137 166q26-10 55-9l16 7-13 12h-62l-8-4 12-6Zm326 0q-26-10-55-9l-16 7 13 12h62l8-4-12-6Z" fill="#0b1929"/>
+                    <path d="M228 165q72-11 144 0l-15 48H243l-15-48Z" fill="#0a1828"/>
+                    <path d="M243 174q57-8 114 0l-9 29H252l-9-29Z" fill="#142d42"/>
+                    <path d="M255 179v20m15-22v24m15-25v26m15-26v26m15-26v26m15-25v24m15-22v20" />
+                    <path d="M248 219h104l-11 16h-82l-11-16Z" fill="#0a1828"/>
+                    <path d="M266 224h68m-59 6h50"/>
+                    <path d="M91 206h418M158 235h284"/>
+                    <path d="M102 129 83 122l-8 15 24 10m399-18 19-7 8 15-24 10"/>
+                    <circle cx="112" cy="207" r="25" fill="#091522"/>
+                    <circle cx="112" cy="207" r="16"/>
+                    <circle cx="112" cy="207" r="5"/>
+                    <circle cx="488" cy="207" r="25" fill="#091522"/>
+                    <circle cx="488" cy="207" r="16"/>
+                    <circle cx="488" cy="207" r="5"/>
+                  </g>
+                  <g fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M300 37c-44 0-77 8-103 25l-56 40c-19 14-34 33-44 55l-28 48q-7 12 1 24l30 11 57 8 30-10h226l30 10 57-8 30-11q8-12 1-24l-28-48c-10-22-25-41-44-55l-56-40c-26-17-59-25-103-25Z"/>
+                    <path d="M205 66q35-19 95-19t95 19l43 37-30 47H192l-30-47 43-37Z"/>
+                    <path d="M181 108h238l-11 38H192z" fill="url(#exterior-glass)"/>
+                    <path d="M193 148q107-25 214 0m-169-42 9 10m72 0 9-10" />
+                    <path d="M124 165q32-17 71-15l29 12-23 23h-80l-12-8 15-12Zm352 0q-32-17-71-15l-29 12 23 23h80l12-8-15-12Z"/>
+                    <path d="M137 166q26-10 55-9l16 7-13 12h-62l-8-4 12-6Zm326 0q-26-10-55-9l-16 7 13 12h62l8-4-12-6Z"/>
+                    <path d="M228 165q72-11 144 0l-15 48H243l-15-48Z"/>
+                    <path d="M243 174q57-8 114 0l-9 29H252l-9-29Z"/>
+                    <path d="M255 179v20m15-22v24m15-25v26m15-26v26m15-26v26m15-25v24m15-22v20"/>
+                    <path d="M248 219h104l-11 16h-82l-11-16Zm-157-13h38m358 0h38"/>
+                    <path d="M153 117l-23-8m317 8 23-8"/>
+                    <path d="m272 131 15-4m41 4-15-4"/>
+                    <path d="M98 225h31m342 0h31"/>
+                  </g>
+                  <g fill="#38bdf8" stroke="#07101f" stroke-width="4">
+                    <circle cx="112" cy="207" r="6"/><circle cx="488" cy="207" r="6"/>
+                    <circle cx="205" cy="155" r="6"/><circle cx="395" cy="155" r="6"/>
+                  </g>
+                </svg>
+                <div class="blueprint-scan" aria-hidden="true"></div>
+                <button class="blueprint-marker marker-exterior-front" type="button"><i></i><span data-i18n="component_frontend">Frontend</span></button>
+                <button class="blueprint-marker marker-exterior-grille" type="button"><i></i><span data-i18n="component_air_grill_shutter">Aktive Kühlergrilljalousie</span></button>
+                <button class="blueprint-marker marker-exterior-thermal" type="button"><i></i><span data-i18n="component_thermal_front_end">Thermal Front End</span></button>
+                <button class="blueprint-marker marker-exterior-lid" type="button"><i></i><span data-i18n="component_active_lid">activeLID</span></button>
+                <button class="blueprint-marker marker-exterior-composite" type="button"><i></i><span data-i18n="component_composite">Faserverbund</span></button>
+              </div>
+            </article>
+          </div>
+          <section class="tool-ratings" aria-labelledby="tool-ratings-title">
+            <div class="tool-ratings-header">
+              <div>
+                <p class="eyebrow" data-i18n="tool_ratings_label">KOMPETENZPROFIL · RATINGS</p>
+                <h3 id="tool-ratings-title" data-i18n="tool_ratings_title">Software &amp; Tools</h3>
+              </div>
+              <div class="rating-legend" aria-label="Bewertungsskala" data-i18n-aria-label="aria_rating_scale">
+                <span><b>1–5 / 5</b> <span data-i18n="rating_scale_label" data-german-text="Bewertungsskala">Bewertungsskala</span></span>
+              </div>
+            </div>
+            <div class="tool-rating-groups">
+              <section class="tool-rating-group" aria-labelledby="tool-rating-cad-systems">
+                <h4 id="tool-rating-cad-systems" data-i18n="tool_rating_cad_systems" data-german-text="CAD- und CAx-Systeme">CAD- und CAx-Systeme</h4>
+                <div class="tool-rating-column-headings">
+                  <button class="tool-rating-sort" type="button" data-sort-key="group" aria-pressed="false"><span data-i18n="rating_column_group" data-german-text="Gruppe">Gruppe</span><span class="tool-rating-sort-indicator" aria-hidden="true">↕</span></button>
+                  <button class="tool-rating-sort" type="button" data-sort-key="software" aria-pressed="false"><span data-i18n="rating_column_software" data-german-text="Software">Software</span><span class="tool-rating-sort-indicator" aria-hidden="true">↕</span></button>
+                  <button class="tool-rating-sort" type="button" data-sort-key="rating" aria-pressed="false"><span data-i18n="rating_column_rating" data-german-text="Rating">Rating</span><span class="tool-rating-sort-indicator" aria-hidden="true">↕</span></button>
+                </div>
+                <p class="sr-only tool-rating-sort-status" role="status" aria-live="polite" aria-atomic="true"></p>
+                <ul class="tool-rating-list">
+                  <li class="tool-rating-item" data-rating="5"><span class="tool-rating-category" data-i18n="rating_group_cad" data-german-text="CAD">CAD</span><span class="tool-rating-product"><span class="tool-logo" data-tool="catia" aria-hidden="true">CAT</span><span class="tool-rating-name">CATIA V5</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">5/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="5"><span class="tool-rating-category" data-i18n="rating_group_cad" data-german-text="CAD">CAD</span><span class="tool-rating-product"><span class="tool-logo" data-tool="nx" aria-hidden="true">NX</span><span class="tool-rating-name">Siemens NX</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">5/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="5"><span class="tool-rating-category" data-i18n="rating_group_cad" data-german-text="CAD">CAD</span><span class="tool-rating-product"><span class="tool-logo" data-tool="inventor" aria-hidden="true">INV</span><span class="tool-rating-name">Autodesk Inventor</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">5/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="5"><span class="tool-rating-category" data-i18n="rating_group_gdt" data-german-text="GD&amp;T">GD&amp;T</span><span class="tool-rating-product"><span class="tool-logo" data-tool="3dcs" aria-hidden="true">3DCS</span><span class="tool-rating-name">3DCS Variation Analyst 7</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">5/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="3"><span class="tool-rating-category" data-i18n="rating_group_manufacturing" data-german-text="Fertigung">Fertigung</span><span class="tool-rating-product"><span class="tool-logo" data-tool="moldflow" aria-hidden="true">MOLD</span><span class="tool-rating-name">Moldflow</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">3/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="3"><span class="tool-rating-category" data-i18n="rating_group_manufacturing" data-german-text="Fertigung">Fertigung</span><span class="tool-rating-product"><span class="tool-logo" data-tool="autoform" aria-hidden="true">AF</span><span class="tool-rating-name">Autoform</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">3/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="4"><span class="tool-rating-category" data-i18n="rating_group_cae" data-german-text="CAE">CAE</span><span class="tool-rating-product"><span class="tool-logo" data-tool="cae-meshing" aria-hidden="true">CAE</span><span class="tool-rating-name" data-i18n="rating_software_cae_meshing">CAE-Netzgenerierung</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">4/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="2"><span class="tool-rating-category" data-i18n="rating_group_cad" data-german-text="CAD">CAD</span><span class="tool-rating-product"><span class="tool-logo" data-tool="autocad" aria-hidden="true">CAD</span><span class="tool-rating-name">AutoCAD</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">2/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="2"><span class="tool-rating-category" data-i18n="rating_group_cae" data-german-text="CAE">CAE</span><span class="tool-rating-product"><span class="tool-logo" data-tool="ansys" aria-hidden="true">ANS</span><span class="tool-rating-name">Ansys</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">2/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="1"><span class="tool-rating-category" data-i18n="rating_group_cae" data-german-text="CAE">CAE</span><span class="tool-rating-product"><span class="tool-logo" data-tool="hyperworks" aria-hidden="true">HW</span><span class="tool-rating-name">Altair Hyperworks</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">1/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="1"><span class="tool-rating-category" data-i18n="rating_group_cae" data-german-text="CAE">CAE</span><span class="tool-rating-product"><span class="tool-logo" data-tool="lsdyna" aria-hidden="true">LSD</span><span class="tool-rating-name">LS DYNA</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">1/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="3"><span class="tool-rating-category" data-i18n="rating_group_modelling" data-german-text="Modellierung">Modellierung</span><span class="tool-rating-product"><span class="tool-logo" data-tool="3dsmax" aria-hidden="true">3DS</span><span class="tool-rating-name">3DS MAX</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">3/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="1"><span class="tool-rating-category" data-i18n="rating_group_modelling" data-german-text="Modellierung">Modellierung</span><span class="tool-rating-product"><span class="tool-logo" data-tool="blender" aria-hidden="true">BL</span><span class="tool-rating-name">Blender</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">1/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="1"><span class="tool-rating-category" data-i18n="rating_group_cfd" data-german-text="CFD">CFD</span><span class="tool-rating-product"><span class="tool-logo" data-tool="starccm" aria-hidden="true">CCM</span><span class="tool-rating-name">StarCCM+</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">1/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="2"><span class="tool-rating-category" data-i18n="rating_group_calculation" data-german-text="Berechnung">Berechnung</span><span class="tool-rating-product"><span class="tool-logo" data-tool="mathematica" aria-hidden="true">Wf</span><span class="tool-rating-name">Wolfram Mathematica</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">2/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="2"><span class="tool-rating-category" data-i18n="rating_group_modelling" data-german-text="Modellierung">Modellierung</span><span class="tool-rating-product"><span class="tool-logo" data-tool="unity" aria-hidden="true">U</span><span class="tool-rating-name">Unity 3D</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">2/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="4"><span class="tool-rating-category" data-i18n="rating_group_pdm_oem" data-german-text="PDM &amp; OEM Systeme">PDM &amp; OEM Systeme</span><span class="tool-rating-product"><span class="tool-logo" data-tool="pdmplm" aria-hidden="true">PLM</span><span class="tool-rating-name">PDM / PLM</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">4/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="4"><span class="tool-rating-category" data-i18n="rating_group_pdm" data-german-text="PDM">PDM</span><span class="tool-rating-product"><span class="tool-logo" data-tool="database" aria-hidden="true">DB</span><span class="tool-rating-name" data-i18n="rating_software_databases">Datenbanken</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">4/5</span></span></li>
+                </ul>
+              </section>
+              <section class="tool-rating-group" aria-labelledby="tool-rating-web-media">
+                <h4 id="tool-rating-web-media" data-i18n="tool_rating_web_media" data-german-text="Web &amp; Medien">Web &amp; Medien</h4>
+                <div class="tool-rating-column-headings">
+                  <button class="tool-rating-sort" type="button" data-sort-key="group" aria-pressed="false"><span data-i18n="rating_column_group" data-german-text="Gruppe">Gruppe</span><span class="tool-rating-sort-indicator" aria-hidden="true">↕</span></button>
+                  <button class="tool-rating-sort" type="button" data-sort-key="software" aria-pressed="false"><span data-i18n="rating_column_software" data-german-text="Software">Software</span><span class="tool-rating-sort-indicator" aria-hidden="true">↕</span></button>
+                  <button class="tool-rating-sort" type="button" data-sort-key="rating" aria-pressed="false"><span data-i18n="rating_column_rating" data-german-text="Rating">Rating</span><span class="tool-rating-sort-indicator" aria-hidden="true">↕</span></button>
+                </div>
+                <p class="sr-only tool-rating-sort-status" role="status" aria-live="polite" aria-atomic="true"></p>
+                <ul class="tool-rating-list">
+                  <li class="tool-rating-item" data-rating="3"><span class="tool-rating-category" data-i18n="rating_group_programming" data-german-text="Programmiersprache">Programmiersprache</span><span class="tool-rating-product"><span class="tool-logo" data-tool="html" aria-hidden="true">&lt;/&gt;</span><span class="tool-rating-name">HTML</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">3/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="3"><span class="tool-rating-category" data-i18n="rating_group_programming" data-german-text="Programmiersprache">Programmiersprache</span><span class="tool-rating-product"><span class="tool-logo" data-tool="javascript" aria-hidden="true">JS</span><span class="tool-rating-name">JavaScript</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">3/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="3"><span class="tool-rating-category" data-i18n="rating_group_programming" data-german-text="Programmiersprache">Programmiersprache</span><span class="tool-rating-product"><span class="tool-logo" data-tool="python" aria-hidden="true">Py</span><span class="tool-rating-name">Python</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">3/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="3"><span class="tool-rating-category" data-i18n="rating_group_programming" data-german-text="Programmiersprache">Programmiersprache</span><span class="tool-rating-product"><span class="tool-logo" data-tool="vba" aria-hidden="true">VBA</span><span class="tool-rating-name">VBA</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">3/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="3"><span class="tool-rating-category" data-i18n="rating_group_programming" data-german-text="Programmiersprache">Programmiersprache</span><span class="tool-rating-product"><span class="tool-logo" data-tool="xml" aria-hidden="true">XML</span><span class="tool-rating-name">XML</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">3/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="3"><span class="tool-rating-category" data-i18n="rating_group_code_editor" data-german-text="Code-Editor">Code-Editor</span><span class="tool-rating-product"><span class="tool-logo" data-tool="vscode" aria-hidden="true">VS</span><span class="tool-rating-name">VS Code</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">3/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="4"><span class="tool-rating-category" data-i18n="rating_group_media" data-german-text="Medientechnik">Medientechnik</span><span class="tool-rating-product"><span class="tool-logo" data-tool="adobe" aria-hidden="true">Ps</span><span class="tool-rating-name">Adobe Suite (Photoshop, Premiere)</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">4/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="5"><span class="tool-rating-category" data-i18n="rating_group_audio" data-german-text="Audiotechnik">Audiotechnik</span><span class="tool-rating-product"><span class="tool-logo" data-tool="cubase" aria-hidden="true">Cb</span><span class="tool-rating-name">Cubase &amp; VST Audio Engineering</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">5/5</span></span></li>
+                </ul>
+              </section>
+              <section class="tool-rating-group" aria-labelledby="tool-rating-office-productivity">
+                <h4 id="tool-rating-office-productivity" data-i18n="tool_rating_office_productivity" data-german-text="Office &amp; Produktivität">Office &amp; Produktivität</h4>
+                <div class="tool-rating-column-headings">
+                  <button class="tool-rating-sort" type="button" data-sort-key="group" aria-pressed="false"><span data-i18n="rating_column_group" data-german-text="Gruppe">Gruppe</span><span class="tool-rating-sort-indicator" aria-hidden="true">↕</span></button>
+                  <button class="tool-rating-sort" type="button" data-sort-key="software" aria-pressed="false"><span data-i18n="rating_column_software" data-german-text="Software">Software</span><span class="tool-rating-sort-indicator" aria-hidden="true">↕</span></button>
+                  <button class="tool-rating-sort" type="button" data-sort-key="rating" aria-pressed="false"><span data-i18n="rating_column_rating" data-german-text="Rating">Rating</span><span class="tool-rating-sort-indicator" aria-hidden="true">↕</span></button>
+                </div>
+                <p class="sr-only tool-rating-sort-status" role="status" aria-live="polite" aria-atomic="true"></p>
+                <ul class="tool-rating-list">
+                  <li class="tool-rating-item" data-rating="4"><span class="tool-rating-category" data-i18n="rating_group_ai" data-german-text="KI">KI</span><span class="tool-rating-product"><span class="tool-logo" data-tool="copilot" aria-hidden="true">AI</span><span class="tool-rating-name">CoPilot</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">4/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="4"><span class="tool-rating-category" data-i18n="rating_group_project_management" data-german-text="Projektmanagement">Projektmanagement</span><span class="tool-rating-product"><span class="tool-logo" data-tool="project" aria-hidden="true">P</span><span class="tool-rating-name">Microsoft Project</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">4/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="5"><span class="tool-rating-category" data-i18n="rating_group_office" data-german-text="MS Office 365">MS Office 365</span><span class="tool-rating-product"><span class="tool-logo" data-tool="word" aria-hidden="true">W</span><span class="tool-rating-name">Word</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">5/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="5"><span class="tool-rating-category" data-i18n="rating_group_office" data-german-text="MS Office 365">MS Office 365</span><span class="tool-rating-product"><span class="tool-logo" data-tool="excel" aria-hidden="true">X</span><span class="tool-rating-name">Excel</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">5/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="4"><span class="tool-rating-category" data-i18n="rating_group_office" data-german-text="MS Office 365">MS Office 365</span><span class="tool-rating-product"><span class="tool-logo" data-tool="powerbi" aria-hidden="true">BI</span><span class="tool-rating-name">PowerQuery / BI</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">4/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="5"><span class="tool-rating-category" data-i18n="rating_group_office" data-german-text="MS Office 365">MS Office 365</span><span class="tool-rating-product"><span class="tool-logo" data-tool="powerpoint" aria-hidden="true">PPT</span><span class="tool-rating-name">PowerPoint</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">5/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="5"><span class="tool-rating-category" data-i18n="rating_group_office" data-german-text="MS Office 365">MS Office 365</span><span class="tool-rating-product"><span class="tool-logo" data-tool="outlook" aria-hidden="true">O</span><span class="tool-rating-name">Outlook</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">5/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="5"><span class="tool-rating-category" data-i18n="rating_group_office" data-german-text="MS Office 365">MS Office 365</span><span class="tool-rating-product"><span class="tool-logo" data-tool="teams" aria-hidden="true">T</span><span class="tool-rating-name">Teams</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">5/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="5"><span class="tool-rating-category" data-i18n="rating_group_office" data-german-text="MS Office 365">MS Office 365</span><span class="tool-rating-product"><span class="tool-logo" data-tool="onedrive" aria-hidden="true">1D</span><span class="tool-rating-name">OneDrive</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">5/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="5"><span class="tool-rating-category" data-i18n="rating_group_office" data-german-text="MS Office 365">MS Office 365</span><span class="tool-rating-product"><span class="tool-logo" data-tool="sharepoint" aria-hidden="true">SP</span><span class="tool-rating-name">SharePoint</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">5/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="5"><span class="tool-rating-category" data-i18n="rating_group_office" data-german-text="MS Office 365">MS Office 365</span><span class="tool-rating-product"><span class="tool-logo" data-tool="planner" aria-hidden="true">PLN</span><span class="tool-rating-name">Planner</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">5/5</span></span></li>
+                  <li class="tool-rating-item" data-rating="5"><span class="tool-rating-category" data-i18n="rating_group_office" data-german-text="MS Office 365">MS Office 365</span><span class="tool-rating-product"><span class="tool-logo" data-tool="visio" aria-hidden="true">V</span><span class="tool-rating-name">Visio</span></span><span class="tool-rating-status"><span class="rating-dots" aria-hidden="true"></span><span class="rating-level">5/5</span></span></li>
+                </ul>
+              </section>
+            </div>
+            <div class="tool-additional">
+              <section class="tool-additional-group" aria-labelledby="tool-other-title">
+                <h4 id="tool-other-title" data-i18n="tool_ratings_other">Sonstiges</h4>
+                <p><span data-i18n="tool_ratings_driving_license">Führerschein</span> <strong data-i18n="driving_license_class_b">Klasse B</strong></p>
+              </section>
+              <section class="tool-additional-group" aria-labelledby="tool-interests-title">
+                <h4 id="tool-interests-title" data-i18n="tool_ratings_interests">Interessen &amp; Hobbys</h4>
+                <div class="tool-interest-tags">
+                  <span data-i18n="tool_hobby_tennis">Tennis</span>
+                  <span data-i18n="tool_hobby_media_informatics">Medieninformatik</span>
+                  <span data-i18n="tool_hobby_music_theory">Musiktheorie</span>
+                  <span data-i18n="tool_hobby_guitar">E-Gitarre</span>
+                </div>
+              </section>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="section career-section" id="laufbahn" aria-labelledby="career-title">
+        <div class="section-heading career-heading">
+          <p class="eyebrow" data-i18n="career_label">03 / LAUFBAHN</p>
+          <h2 id="career-title" data-i18n="career_title">Erfahrung, die<br><span>weiterführt.</span></h2>
+        </div>
+        <div class="timeline" aria-label="Chronologische Laufbahn" data-i18n-aria-label="aria_career_timeline">
+          <article class="timeline-item current">
+            <span class="timeline-date" data-i18n="career_date_current">SEIT 07/2026</span>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-body">
+              <div class="timeline-title-row">
+                <h3 data-i18n="career_role_current">Teamleiter Product Engineering Air Vent</h3>
+                <span class="timeline-badge" data-i18n="career_current">AKTUELL</span>
+              </div>
+              <p class="timeline-company">JOYSONQUIN Automotive Systems GmbH · Rutesheim</p>
+              <p class="timeline-description" data-i18n="career_description_current">Fachliche und disziplinarische Führung eines fünfköpfigen Teams; technische Verantwortung für Air Vent in Serienentwicklung und Akquise.</p>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_components">BAUTEILE</span>
+                <div class="timeline-tags"><span data-i18n="component_air_vent">Air Vent</span></div>
+              </div>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_projects_oems">PROJEKTE / OEMs</span>
+                <div class="timeline-tags"><span data-i18n="career_tag_air_vent_series_development">Air Vent Serienentwicklung</span><span data-i18n="career_tag_oem_undisclosed">OEM nicht benannt</span></div>
+              </div>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_responsibility">VERANTWORTUNG</span>
+                <div class="timeline-tags"><span data-i18n="career_tag_serial_development">Serienentwicklung</span><span data-i18n="career_tag_acquisition">Akquise</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">02/2025 — 06/2026</span>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-body">
+              <h3 data-i18n="career_role_product_engineer">Product Engineer Interior Trim &amp; Air Vent</h3>
+              <p class="timeline-company">JOYSONQUIN Automotive Systems GmbH · Rutesheim</p>
+              <p class="timeline-description" data-i18n="career_description_product_engineer">Entwicklungsverantwortung, Kundenkontakt und Koordination interner sowie externer Teams; zusätzlich Mitarbeit an Akquise und FMEA.</p>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_components">BAUTEILE</span>
+                <div class="timeline-tags"><span data-i18n="component_interior_trim">Innenverkleidung</span><span data-i18n="component_air_vent">Air Vent</span></div>
+              </div>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_projects_oems">PROJEKTE / OEMs</span>
+                <div class="timeline-tags"><span>Mercedes-Benz</span><span>Audi</span><span>BMW</span><span>Lamborghini</span></div>
+              </div>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_responsibility">VERANTWORTUNG</span>
+                <div class="timeline-tags"><span data-i18n="career_tag_development">Entwicklung</span><span data-i18n="career_tag_customer_contact">Kundenkontakt</span><span data-i18n="career_tag_team_coordination">Teamkoordination</span><span>FMEA</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">04/2019 — 01/2025</span>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-body">
+              <h3 data-i18n="career_role_project_engineer">Projektingenieur Cockpit / Frontend-Modul</h3>
+              <p class="timeline-company" data-i18n="career_company_opmobility">OPmobility (ehemals HBPO) · Sindelfingen</p>
+              <p class="timeline-description" data-i18n="career_description_project_engineer">Technische Verantwortung in internationaler Vor- und Serienentwicklung; Zusammenarbeit mit Entwicklungsteams in Deutschland, China und Indien.</p>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_components">BAUTEILE</span>
+                <div class="timeline-tags"><span data-i18n="component_cockpit">Cockpit</span><span data-i18n="component_frontend_module">Frontend-Modul</span><span>Air Grill Shutter</span><span>activeLID</span></div>
+              </div>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_projects_oems">PROJEKTE / OEMs</span>
+                <div class="timeline-tags"><span>Geely / Lotus</span><span>Mercedes-Benz MRA2 / EVA2</span><span>Audi</span><span>Porsche</span></div>
+              </div>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_responsibility">VERANTWORTUNG</span>
+                <div class="timeline-tags"><span data-i18n="career_tag_project_leadership">Projektleitung</span><span data-i18n="career_tag_international_work">International</span><span data-i18n="career_tag_pre_series_development">Vor- &amp; Serienentwicklung</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">01/2017 — 03/2019</span>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-body">
+              <h3 data-i18n="career_role_thermal_project_lead">Technischer Projektleiter Thermal Front End</h3>
+              <p class="timeline-company">Valeo Klimasysteme GmbH · Bietigheim-Bissingen</p>
+              <p class="timeline-description" data-i18n="career_description_thermal">Technische Leitung der Vor- und Serienentwicklung von Frontendmodulen; internationale Projektsteuerung und Toleranzmanagement.</p>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_components">BAUTEILE</span>
+                <div class="timeline-tags"><span data-i18n="component_thermal_front_end">Thermal Front End</span><span data-i18n="component_frontend_module">Frontendmodule</span></div>
+              </div>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_projects_oems">PROJEKTE / OEMs</span>
+                <div class="timeline-tags"><span>Mercedes-Benz</span></div>
+              </div>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_responsibility">VERANTWORTUNG</span>
+                <div class="timeline-tags"><span data-i18n="career_tag_technical_leadership">Technische Leitung</span><span data-i18n="career_tag_tolerance_management">Toleranzmanagement</span><span data-i18n="career_tag_validation">Validierung</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">12/2015 — 12/2016</span>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-body">
+              <h3 data-i18n="career_role_component_engineer">Entwicklungsingenieur / Bauteilverantwortlicher</h3>
+              <p class="timeline-company" data-i18n="career_company_daimler">Daimler AG (über invenio GmbH) · Sindelfingen</p>
+              <p class="timeline-description" data-i18n="career_description_component_engineer">Bauteilverantwortung für das Himmel- und Säulenpaket des E-Klasse Coupé (C238).</p>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_components">BAUTEILE</span>
+                <div class="timeline-tags"><span data-i18n="component_headliner_package">Himmelpaket</span><span data-i18n="component_pillar_package">Säulenpaket</span></div>
+              </div>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_projects_oems">PROJEKTE / OEMs</span>
+                <div class="timeline-tags"><span data-i18n="career_project_mercedes_e_class_coupe">Mercedes-Benz E-Klasse Coupé (C238)</span></div>
+              </div>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_responsibility">VERANTWORTUNG</span>
+                <div class="timeline-tags"><span data-i18n="career_tag_component_ownership">Bauteilverantwortung</span><span data-i18n="career_tag_design_engineering">Konstruktion</span><span data-i18n="career_tag_series_support">Serienbetreuung</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">2013 — 2015</span>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-body">
+              <h3 data-i18n="career_role_early">Entwicklung, Projektmanagement &amp; Forschung</h3>
+              <p class="timeline-company">Minda Schenk · eder GmbH · HTWK Leipzig</p>
+              <p class="timeline-description" data-i18n="career_description_early">Arbeit an Faserverbund-Strukturbauteilen und CAD-Daten; Forschungskooperation zur Mensch-Roboter-Kooperation im BMW-Werk Leipzig.</p>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_components">BAUTEILE</span>
+                <div class="timeline-tags"><span data-i18n="component_composite_structures">Faserverbund-Strukturbauteile</span><span data-i18n="component_cad_data">CAD-Daten</span></div>
+              </div>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_projects_oems">PROJEKTE / OEMs</span>
+                <div class="timeline-tags"><span data-i18n="career_human_robot_research">Mensch-Roboter-Forschung</span><span data-i18n="career_bmw_leipzig_plant">BMW-Werk Leipzig</span></div>
+              </div>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_responsibility">VERANTWORTUNG</span>
+                <div class="timeline-tags"><span data-i18n="career_tag_development">Entwicklung</span><span>CAD</span><span data-i18n="career_tag_project_management">Projektmanagement</span><span data-i18n="career_tag_research">Forschung</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-item education">
+            <span class="timeline-date">2011 — 2013</span>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-body">
+              <h3 data-i18n="career_role_masters">Master of Engineering · Maschinenbau</h3>
+              <p class="timeline-company" data-i18n="career_education_masters">HTWK Leipzig · Gesamtprädikat 1,5</p>
+              <p class="timeline-description" data-i18n="career_description_masters">Schwerpunkte: Mechatronik, Informatik und Freiformflächenkonstruktion mit CATIA V5.</p>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_focus">SCHWERPUNKTE</span>
+                <div class="timeline-tags"><span data-i18n="career_focus_mechatronics">Mechatronik</span><span data-i18n="career_focus_computer_science">Informatik</span><span>CATIA V5</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-item education">
+            <span class="timeline-date">2008 — 2011</span>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-body">
+              <h3 data-i18n="career_role_bachelors">Bachelor of Engineering · Maschinenbau</h3>
+              <p class="timeline-company" data-i18n="career_education_bachelors">HTWK Leipzig · Gesamtprädikat 1,9</p>
+              <div class="timeline-focus">
+                <span class="timeline-focus-label" data-i18n="career_focus">SCHWERPUNKTE</span>
+                <div class="timeline-tags"><span data-i18n="career_focus_mechanical_engineering">Maschinenbau</span><span>HTWK Leipzig</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <section class="career-map" aria-labelledby="career-map-title">
+          <div class="career-map-heading">
+            <p class="eyebrow" data-i18n="career_map_label">KARRIERE-DIAGRAMM</p>
+            <h3 id="career-map-title" data-i18n="career_map_title">Bauteile, Projekte &amp; OEMs im Überblick</h3>
+          </div>
+          <div class="career-map-scroll" role="region" aria-labelledby="career-map-title" tabindex="0">
+            <table class="career-map-table">
+              <caption class="sr-only" data-i18n="career_map_caption">Berufliche Stationen und zugehörige Bauteile, Projekte und OEMs</caption>
+              <thead>
+                <tr>
+                  <th scope="col" data-i18n="career_map_station">ZEITRAUM / STATION</th>
+                  <th scope="col" data-i18n="career_map_components">BAUTEILE</th>
+                  <th scope="col" data-i18n="career_map_projects">PROJEKTE</th>
+                  <th scope="col" data-i18n="career_map_oems">OEMs</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">
+                    <span class="career-map-date" data-i18n="career_date_current">SEIT 07/2026</span>
+                    <strong class="career-map-role" data-i18n="career_role_current">Teamleiter Product Engineering Air Vent</strong>
+                    <span class="career-map-company">JOYSONQUIN · Rutesheim</span>
+                  </th>
+                  <td><div class="career-map-tags components"><span class="career-component-preview"><img src="assets/components/air-vent.svg" width="44" height="30" alt=""><span data-i18n="component_air_vent">Air Vent</span></span></div></td>
+                  <td><div class="career-map-tags projects"><span data-i18n="career_tag_team_leadership">Teamleitung</span><span data-i18n="career_tag_technical_acquisition">Technische Akquise</span></div></td>
+                  <td><div class="career-map-tags oems"><span>Mercedes-Benz</span><span>Audi</span><span>BMW</span><span>Lamborghini</span></div></td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <span class="career-map-date">02/2025 — 06/2026</span>
+                    <strong class="career-map-role" data-i18n="career_role_product_engineer">Product Engineer Interior Trim &amp; Air Vent</strong>
+                    <span class="career-map-company">JOYSONQUIN · Rutesheim</span>
+                  </th>
+                  <td><div class="career-map-tags components"><span class="career-component-preview"><img src="assets/components/interior-trim.svg" width="44" height="30" alt=""><span data-i18n="component_interior">Interieur</span></span><span class="career-component-preview"><img src="assets/components/air-vent.svg" width="44" height="30" alt=""><span data-i18n="component_air_vent">Air Vent</span></span></div></td>
+                  <td><div class="career-map-tags projects"><span data-i18n="career_tag_development_acquisition">Entwicklung &amp; Akquise</span><span>FMEA</span></div></td>
+                  <td><div class="career-map-tags oems"><span>Mercedes-Benz</span><span>Audi</span><span>BMW</span><span>Lamborghini</span></div></td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <span class="career-map-date">04/2019 — 01/2025</span>
+                    <strong class="career-map-role" data-i18n="career_role_project_engineer_map">Projektingenieur Cockpit / Frontend</strong>
+                    <span class="career-map-company">OPmobility · Sindelfingen</span>
+                  </th>
+                  <td><div class="career-map-tags components"><span class="career-component-preview"><img src="assets/components/cockpit.svg" width="44" height="30" alt=""><span data-i18n="component_cockpit">Cockpit</span></span><span class="career-component-preview"><img src="assets/components/frontend.svg" width="44" height="30" alt=""><span data-i18n="component_frontend">Frontend</span></span><span class="career-component-preview"><img src="assets/components/air-grill-shutter.svg" width="44" height="30" alt=""><span data-i18n="component_grille">Kühlergrill</span></span><span class="career-component-preview"><img src="assets/components/frontend.svg" width="44" height="30" alt=""><span>activeLID</span></span></div></td>
+                  <td><div class="career-map-tags projects"><span>Geely / Lotus Air Grill Shutter</span><span>Mercedes-Benz MRA2 / EVA2</span><span>activeLID</span></div></td>
+                  <td><div class="career-map-tags oems"><span>Geely</span><span>Lotus</span><span>Mercedes-Benz</span><span>Audi</span><span>Porsche</span></div></td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <span class="career-map-date">01/2017 — 03/2019</span>
+                    <strong class="career-map-role" data-i18n="career_role_thermal_project_lead">Technischer Projektleiter Thermal Front End</strong>
+                    <span class="career-map-company">Valeo · Bietigheim-Bissingen</span>
+                  </th>
+                  <td><div class="career-map-tags components"><span class="career-component-preview"><img src="assets/components/frontend.svg" width="44" height="30" alt=""><span data-i18n="component_thermal">Thermal</span></span><span class="career-component-preview"><img src="assets/components/frontend.svg" width="44" height="30" alt=""><span data-i18n="component_frontend">Frontend</span></span></div></td>
+                  <td><div class="career-map-tags projects"><span data-i18n="career_tag_pre_series_development">Vor- und Serienentwicklung</span><span data-i18n="career_tag_tolerance_management">Toleranzmanagement</span></div></td>
+                  <td><div class="career-map-tags oems"><span>Mercedes-Benz</span></div></td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <span class="career-map-date">12/2015 — 12/2016</span>
+                    <strong class="career-map-role" data-i18n="career_role_component_engineer">Entwicklungsingenieur / Bauteilverantwortlicher</strong>
+                    <span class="career-map-company">Daimler / invenio · Sindelfingen</span>
+                  </th>
+                  <td><div class="career-map-tags components"><span class="career-component-preview"><img src="assets/components/interior-trim.svg" width="44" height="30" alt=""><span data-i18n="component_headliner">Dachhimmelverkleidung</span></span><span class="career-component-preview"><img src="assets/components/interior-trim.svg" width="44" height="30" alt=""><span data-i18n="component_pillar">A/C - Säulenverkleidung</span></span></div></td>
+                  <td><div class="career-map-tags projects"><span data-i18n="career_project_e_class_coupe">E-Klasse Coupé (C238)</span></div></td>
+                  <td><div class="career-map-tags oems"><span>Mercedes-Benz</span></div></td>
+                </tr>
+                <tr>
+                  <th scope="row">
+                    <span class="career-map-date">2013 — 2015</span>
+                    <strong class="career-map-role" data-i18n="career_role_early">Entwicklung, Projektmanagement &amp; Forschung</strong>
+                    <span class="career-map-company">Minda Schenk · eder · HTWK Leipzig</span>
+                  </th>
+                  <td><div class="career-map-tags components"><span class="career-component-preview"><img src="assets/components/composite-structure.svg" width="44" height="30" alt=""><span data-i18n="component_composite">Faserverbund</span></span><span class="career-component-preview"><img src="assets/components/composite-structure.svg" width="44" height="30" alt=""><span data-i18n="component_cad">CAD</span></span></div></td>
+                  <td><div class="career-map-tags projects"><span data-i18n="career_human_robot_cooperation">Mensch-Roboter-Kooperation</span><span data-i18n="career_bmw_leipzig_plant">BMW-Werk Leipzig</span></div></td>
+                  <td><div class="career-map-tags oems"><span>BMW</span></div></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </section>
+
+      <section class="testimonials-section" id="stimmen" aria-labelledby="testimonials-title">
+        <div class="section testimonials-inner">
+            <div class="section-heading">
+              <p class="eyebrow" data-i18n="testimonials_label">04 / STIMMEN AUS ARBEITSZEUGNISSEN</p>
+              <h3 id="testimonials-title" data-i18n="testimonials_title">Was Zusammenarbeit<br><span>konkret bedeutet.</span></h3>
+            </div>
+            <div class="testimonials-grid">
+              <figure class="testimonial-card">
+                <blockquote data-i18n="testimonial_1">Auch bei hoher Auslastung zuverlässig und eigenständig: Komplexe Aufgaben werden strukturiert zu tragfähigen Lösungen geführt.</blockquote>
+              </figure>
+              <figure class="testimonial-card">
+                <blockquote data-i18n="testimonial_2">Analytisches Denken, schnelle Auffassung und ein ausgeprägtes Verantwortungsbewusstsein prägen die tägliche Arbeit.</blockquote>
+              </figure>
+              <figure class="testimonial-card">
+                <blockquote data-i18n="testimonial_3">Verbindliche Kommunikation und konstruktive Zusammenarbeit verbinden unterschiedliche Fachbereiche zu einem gemeinsamen Ziel.</blockquote>
+              </figure>
+              <figure class="testimonial-card">
+                <blockquote data-i18n="testimonial_4">Internationale Entwicklungsarbeit über Deutschland, China und Indien hinweg wird klar koordiniert und zuverlässig vorangetrieben.</blockquote>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="kontakt" aria-labelledby="contact-title">
+        <div class="contact-inner">
+          <p class="eyebrow" data-i18n="contact_label">05 / KONTAKT</p>
+          <h2 id="contact-title" data-i18n="contact_title">Gute Projekte beginnen<br>mit einem <span>Gespräch.</span></h2>
+          <p data-i18n="contact_text">Sie suchen technische Führung, Erfahrung im Automotive-Umfeld oder einen klaren Blick auf Ihr nächstes Entwicklungsprojekt? Ich freue mich auf den Austausch.</p>
+          <a class="button button-primary contact-button" href="mailto:sbrik1988@gmail.com"><span data-i18n="contact_button">Kontakt aufnehmen</span> <span aria-hidden="true">↗</span></a>
+          <div class="contact-details">
+            <a class="contact-detail" href="mailto:sbrik1988@gmail.com"><span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M4 7l8 6 8-6"></path></svg></span><span>sbrik1988@gmail.com</span></a>
+            <a class="contact-detail" href="https://wa.me/4915129471370" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp-Chat mit M. Eng. Semen Brik öffnen" data-i18n-aria-label="social_whatsapp_chat" title="WhatsApp"><span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1-4.2a8.5 8.5 0 1 1 16-4.1z"></path><path d="M8.2 7.4c.2-.5.5-.5.8-.5h.4c.2 0 .4.1.5.4l.7 1.7c.1.3.1.5-.1.7l-.6.7c.9 1.7 2.1 2.9 3.8 3.7l.7-.8c.2-.2.4-.3.7-.2l1.7.8c.3.1.4.3.4.5 0 .5-.2 1.4-.7 1.8-.5.5-1.2.7-2 .6-1.1-.2-2.5-.8-4.1-2.1-1.3-1.1-2.3-2.4-2.8-3.7-.5-1.3-.2-2.7.6-3.6z"></path></svg></span><span>+49 151 29471370</span></a>
+            <a class="contact-detail" href="https://www.linkedin.com/in/sbrik/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn-Profil von M. Eng. Semen Brik öffnen" data-i18n-aria-label="social_linkedin_profile" title="LinkedIn-Profil von M. Eng. Semen Brik öffnen" data-i18n-title="social_linkedin_profile"><span class="contact-icon contact-brand" aria-hidden="true">in</span><span>LinkedIn</span></a>
+            <a class="contact-detail" href="https://www.xing.com/profile/Semen_Brik" target="_blank" rel="noopener noreferrer" aria-label="XING-Profil von M. Eng. Semen Brik öffnen" data-i18n-aria-label="social_xing_profile" title="XING-Profil von M. Eng. Semen Brik öffnen" data-i18n-title="social_xing_profile"><span class="contact-icon contact-brand" aria-hidden="true">X</span><span>XING</span></a>
+            <span data-i18n="contact_location">74321 Bietigheim-Bissingen, Deutschland</span>
+          </div>
+        </div>
+        <div class="contact-watermark" aria-hidden="true">SB.</div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a href="#start" data-i18n="footer_back_to_top">Zurück nach oben ↑</a>
+      <time class="site-datetime" id="current-datetime"></time>
+      <span class="footer-year">© <span id="current-year">2026</span> M. Eng. Semen Brik</span>
+    </footer>
+  </body>
+</html>

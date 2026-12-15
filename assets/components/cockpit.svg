@@ -1,0 +1,376 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 850" width="1200" height="850" style="background-color:#0b2447; font-family: &#39;Courier New&#39;, Courier, monospace;">
+  <defs>
+    
+    <pattern id="smallGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#19376d" stroke-width="0.6" />
+    </pattern>
+    <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#smallGrid)" />
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#2b547e" stroke-width="1.2" />
+    </pattern>
+
+    
+    <marker id="arrowStart" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 10 1 L 0 5 L 10 9 z" fill="#7dd3fc" />
+    </marker>
+    <marker id="arrowEnd" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7dd3fc" />
+    </marker>
+
+    
+    <marker id="airArrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+    </marker>
+    <marker id="mountArrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#facc15" />
+    </marker>
+
+    
+    <pattern id="hatch" width="8" height="8" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#7dd3fc" stroke-width="1" stroke-opacity="0.55" />
+    </pattern>
+    <pattern id="hatchDense" width="5" height="5" patternTransform="rotate(-45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#38bdf8" stroke-width="0.9" stroke-opacity="0.65" />
+    </pattern>
+  </defs>
+
+  
+  <rect width="1200" height="850" fill="url(#grid)" />
+
+  
+  <rect x="20" y="20" width="1160" height="810" fill="none" stroke="#e0f2fe" stroke-width="2.5" />
+  <rect x="28" y="28" width="1144" height="794" fill="none" stroke="#7dd3fc" stroke-width="1" />
+
+  
+  <g fill="#7dd3fc" font-size="11" text-anchor="middle">
+    <text x="160" y="22">1</text><text x="440" y="22">2</text><text x="720" y="22">3</text><text x="1000" y="22">4</text>
+    <text x="160" y="838">1</text><text x="440" y="838">2</text><text x="720" y="838">3</text><text x="1000" y="838">4</text>
+    <text x="14" y="200">A</text><text x="14" y="450">B</text><text x="14" y="700">C</text>
+    <text x="1186" y="200">A</text><text x="1186" y="450">B</text><text x="1186" y="700">C</text>
+  </g>
+
+  
+  
+  
+  <g id="front-view" transform="translate(80, 95)">
+    <text x="0" y="-30" fill="#e0f2fe" font-size="14" font-weight="bold" letter-spacing="1.5">ANSICHT A: COCKPITMODUL-GESAMTBAUGRUPPE (CCB / HVAC / HMI) (1:5)</text>
+
+    
+    <g id="cross-car-beam">
+      
+      <rect x="-15" y="68" width="790" height="22" rx="4" fill="url(#hatch)" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="6,3" />
+      
+      <path d="M -25 52 L -5 52 L -5 108 L -25 108 Z" fill="#081b36" stroke="#facc15" stroke-width="1.8" />
+      <path d="M 765 52 L 785 52 L 785 108 L 765 108 Z" fill="#081b36" stroke="#facc15" stroke-width="1.8" />
+      <circle cx="-15" cy="64" r="3.5" fill="#facc15" /><circle cx="-15" cy="96" r="3.5" fill="#facc15" />
+      <circle cx="775" cy="64" r="3.5" fill="#facc15" /><circle cx="775" cy="96" r="3.5" fill="#facc15" />
+    </g>
+
+    
+    <path d="M 0 155 
+             L 0 65 
+             C 0 28 28 12 75 12 
+             L 230 12 
+             C 255 12 272 24 285 38 
+             L 475 38 
+             C 492 24 512 18 545 18 
+             L 705 18 
+             C 738 18 760 36 760 68 
+             L 760 155 
+             L 725 172 
+             L 470 172 
+             L 455 215 
+             L 305 215 
+             L 290 172 
+             L 35 172 Z" fill="#0b2447" fill-opacity="0.85" stroke="#e0f2fe" stroke-width="2.5" />
+
+    
+    <g id="driver-zone" transform="translate(52, 28)">
+      
+      <rect x="12" y="8" width="165" height="68" rx="8" fill="#081b36" stroke="#e0f2fe" stroke-width="1.8" />
+      <text x="94.5" y="45" fill="#7dd3fc" font-size="10" text-anchor="middle">KOMBIINSTRUMENT</text>
+      
+      <path d="M 48 84 L 140 84 L 152 148 L 36 148 Z" fill="#081b36" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="5,3" />
+      <circle cx="94" cy="116" r="22" fill="none" stroke="#facc15" stroke-width="1.6" />
+      <line x1="94" y1="88" x2="94" y2="144" stroke="#facc15" stroke-width="1" />
+      <line x1="66" y1="116" x2="122" y2="116" stroke="#facc15" stroke-width="1" />
+      <text x="94" y="160" fill="#facc15" font-size="9" text-anchor="middle">LENKSÄULE</text>
+    </g>
+
+    
+    <g id="center-hvac-zone" transform="translate(275, 48)">
+      
+      <rect x="28" y="4" width="154" height="58" rx="6" fill="#081b36" stroke="#e0f2fe" stroke-width="1.8" />
+      <text x="105" y="36" fill="#7dd3fc" font-size="9.5" text-anchor="middle">HEAD-UNIT / HMI</text>
+
+      
+      <rect x="15" y="70" width="180" height="90" rx="6" fill="url(#hatchDense)" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="6,3" />
+      <text x="105" y="112" fill="#e0f2fe" font-size="11" text-anchor="middle" font-weight="bold">HVAC-KLIMAMODUL</text>
+      <text x="105" y="127" fill="#38bdf8" font-size="8.5" text-anchor="middle">WÄRMETAUSCHER &amp; GEBLÄSE</text>
+
+      
+      <path d="M 15 85 L -45 65 L -45 80 L 15 100" fill="none" stroke="#38bdf8" stroke-width="1.4" stroke-dasharray="4,3" />
+      <path d="M 195 85 L 255 65 L 255 80 L 195 100" fill="none" stroke="#38bdf8" stroke-width="1.4" stroke-dasharray="4,3" />
+    </g>
+
+    
+    <g id="passenger-zone" transform="translate(520, 32)">
+      
+      <rect x="18" y="6" width="165" height="54" rx="6" fill="#081b36" stroke="#facc15" stroke-width="1.8" stroke-dasharray="6,3" />
+      <text x="100.5" y="31" fill="#facc15" font-size="10" text-anchor="middle" font-weight="bold">BEIFAHRER-AIRBAG</text>
+      <text x="100.5" y="45" fill="#7dd3fc" font-size="8.5" text-anchor="middle">PAB-MODUL &amp; SCHUSSKANAL</text>
+
+      
+      <rect x="12" y="72" width="185" height="62" rx="5" fill="none" stroke="#e0f2fe" stroke-width="1.6" />
+      <rect x="85" y="80" width="40" height="10" rx="2" fill="none" stroke="#7dd3fc" stroke-width="1.2" />
+      <text x="104.5" y="114" fill="#7dd3fc" font-size="9.5" text-anchor="middle">HANDSCHUHKASTEN</text>
+    </g>
+
+    
+    <line x1="380" y1="-15" x2="380" y2="232" stroke="#38bdf8" stroke-width="1" stroke-dasharray="12,4,2,4" />
+    <text x="385" y="-8" fill="#38bdf8" font-size="11">CL</text>
+
+    <line x1="335" y1="-15" x2="335" y2="232" stroke="#facc15" stroke-width="1.6" stroke-dasharray="10,4,2,4" />
+    <text x="321" y="-12" fill="#facc15" font-size="12" font-weight="bold">B</text>
+    <text x="321" y="244" fill="#facc15" font-size="12" font-weight="bold">B</text>
+
+    
+    <g stroke="#7dd3fc" stroke-width="1" fill="#7dd3fc" font-size="11">
+      
+      <line x1="-25" y1="52" x2="-25" y2="-22" />
+      <line x1="785" y1="52" x2="785" y2="-22" />
+      <line x1="-25" y1="-16" x2="785" y2="-16" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+      <rect x="340" y="-25" width="80" height="16" fill="#0b2447" stroke="none" />
+      <text x="380" y="-13" text-anchor="middle">1460.0 mm</text>
+
+      
+      <line x1="0" y1="155" x2="0" y2="245" />
+      <line x1="760" y1="155" x2="760" y2="245" />
+      <line x1="0" y1="238" x2="760" y2="238" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+      <rect x="340" y="229" width="80" height="16" fill="#0b2447" stroke="none" />
+      <text x="380" y="241" text-anchor="middle">1385.0 mm</text>
+
+      
+      <line x1="760" y1="18" x2="825" y2="18" />
+      <line x1="455" y1="215" x2="825" y2="215" />
+      <line x1="818" y1="18" x2="818" y2="215" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+      <text x="826" y="120">540.0 mm</text>
+    </g>
+
+    
+    <g stroke="#e0f2fe" stroke-width="1" fill="#e0f2fe" font-size="11">
+      
+      <polyline points="-15,52 -15,-22 5,-22" fill="none" />
+      <circle cx="17" cy="-22" r="11" fill="#0b2447" stroke="#e0f2fe" />
+      <text x="17" y="-18" text-anchor="middle" stroke="none">1</text>
+
+      
+      <polyline points="145,12 125,-22 105,-22" fill="none" />
+      <circle cx="93" cy="-22" r="11" fill="#0b2447" stroke="#e0f2fe" />
+      <text x="93" y="-18" text-anchor="middle" stroke="none">2</text>
+
+      
+      <polyline points="290,155 245,212 225,212" fill="none" />
+      <circle cx="213" cy="212" r="11" fill="#0b2447" stroke="#e0f2fe" />
+      <text x="213" y="216" text-anchor="middle" stroke="none">3</text>
+
+      
+      <polyline points="620,38 645,-22 665,-22" fill="none" />
+      <circle cx="677" cy="-22" r="11" fill="#0b2447" stroke="#e0f2fe" />
+      <text x="677" y="-18" text-anchor="middle" stroke="none">4</text>
+    </g>
+  </g>
+
+  
+  
+  
+  <g id="section-view" transform="translate(945, 95)">
+    <text x="0" y="-30" fill="#facc15" font-size="13" font-weight="bold" letter-spacing="1">SCHNITT B-B: INTEGRATION (1:5)</text>
+    <text x="25" y="-8" fill="#7dd3fc" font-size="9">INNENRAUM</text>
+    <text x="120" y="-8" fill="#7dd3fc" font-size="9">STIRNWAND</text>
+
+    
+    <path d="M 65 15 Q 25 25 22 75 L 28 185 L 42 185 L 36 75 Q 38 38 72 28 Z" fill="url(#hatch)" stroke="#e0f2fe" stroke-width="1.8" />
+
+    
+    <circle cx="72" cy="82" r="22" fill="#081b36" stroke="#38bdf8" stroke-width="2.2" />
+    <circle cx="72" cy="82" r="16" fill="none" stroke="#7dd3fc" stroke-width="1" />
+    <text x="72" y="85" fill="#38bdf8" font-size="8.5" text-anchor="middle" font-weight="bold">CCB</text>
+
+    
+    <rect x="102" y="55" width="68" height="125" rx="6" fill="url(#hatchDense)" stroke="#e0f2fe" stroke-width="1.8" />
+    <text x="136" y="120" fill="#e0f2fe" font-size="9.5" text-anchor="middle" font-weight="bold">HVAC</text>
+
+    
+    <path d="M 118 55 L 95 18 L 112 18 L 136 55" fill="none" stroke="#38bdf8" stroke-width="1.5" />
+    <line x1="103" y1="30" x2="103" y2="4" stroke="#38bdf8" stroke-width="1.4" marker-end="url(#airArrow)" />
+    <text x="125" y="12" fill="#38bdf8" font-size="8.5">DEFROST</text>
+
+    
+    <g stroke="#e0f2fe" stroke-width="1" fill="#e0f2fe" font-size="11">
+      <polyline points="122,34 152,34 166,34" fill="none" />
+      <circle cx="178" cy="34" r="11" fill="#0b2447" stroke="#e0f2fe" />
+      <text x="178" y="38" text-anchor="middle" stroke="none">5</text>
+    </g>
+  </g>
+
+  
+  
+  
+  <g id="top-view" transform="translate(80, 415)">
+    <text x="0" y="-18" fill="#e0f2fe" font-size="14" font-weight="bold" letter-spacing="1.5">ANSICHT C: DRAUFSICHT - QUERTRÄGER-STRUKTUR, LUFTFÜHRUNG &amp; KABELSATZ</text>
+
+    
+    <path d="M 0 112 Q 190 35 380 42 Q 570 49 760 112 L 760 132 Q 570 72 380 65 Q 190 58 0 132 Z" fill="#0b2447" stroke="#e0f2fe" stroke-width="2.2" />
+
+    
+    <rect x="-25" y="72" width="810" height="16" rx="3" fill="url(#hatch)" stroke="#38bdf8" stroke-width="1.8" />
+    <text x="140" y="83" fill="#e0f2fe" font-size="9" text-anchor="middle" font-weight="bold">COCKPIT-QUERTRÄGER (STAHL / MAGNESIUM)</text>
+
+    
+    <path d="M 10 94 L 750 94" stroke="#facc15" stroke-width="2.5" stroke-dasharray="10,3,2,3" />
+    <text x="610" y="106" fill="#facc15" font-size="9" text-anchor="middle">HAUPT-KABELSATZ (LV / HV)</text>
+
+    
+    <rect x="295" y="32" width="170" height="40" rx="4" fill="#081b36" stroke="#38bdf8" stroke-width="1.6" />
+    <path d="M 295 48 L 65 88 L 65 98 L 295 62" fill="none" stroke="#38bdf8" stroke-width="1.3" />
+    <path d="M 465 48 L 695 88 L 695 98 L 465 62" fill="none" stroke="#38bdf8" stroke-width="1.3" />
+
+    
+    <g stroke="#facc15" stroke-width="1.5">
+      <line x1="180" y1="158" x2="180" y2="128" marker-end="url(#mountArrow)" />
+      <line x1="380" y1="158" x2="380" y2="128" marker-end="url(#mountArrow)" />
+      <line x1="580" y1="158" x2="580" y2="128" marker-end="url(#mountArrow)" />
+    </g>
+    <text x="380" y="172" fill="#facc15" font-size="10.5" text-anchor="middle" font-weight="bold">MODUL-FÜGERICHTUNG (ENDMONTAGE LINIE)</text>
+
+    
+    <g stroke="#7dd3fc" stroke-width="1" fill="#7dd3fc" font-size="11">
+      <line x1="465" y1="32" x2="825" y2="32" />
+      <line x1="760" y1="132" x2="825" y2="132" />
+      <line x1="818" y1="32" x2="818" y2="132" marker-start="url(#arrowStart)" marker-end="url(#arrowEnd)" />
+      <text x="826" y="86">415.0 mm</text>
+    </g>
+
+    
+    <g stroke="#e0f2fe" stroke-width="1" fill="#e0f2fe" font-size="11">
+      <polyline points="685,94 715,152 735,152" fill="none" />
+      <circle cx="747" cy="152" r="11" fill="#0b2447" stroke="#e0f2fe" />
+      <text x="747" y="156" text-anchor="middle" stroke="none">6</text>
+    </g>
+  </g>
+
+  
+  
+  
+  <g id="detail-view" transform="translate(80, 625)">
+    <rect x="0" y="0" width="350" height="190" fill="#081b36" stroke="#7dd3fc" stroke-width="1.2" />
+    <text x="14" y="22" fill="#e0f2fe" font-size="12" font-weight="bold">DETAIL X: A-SÄULEN-ANBINDUNG (2:1)</text>
+
+    
+    <path d="M 225 42 L 295 42 L 295 162 L 225 162 Z" fill="url(#hatch)" stroke="#e0f2fe" stroke-width="2" />
+    <text x="260" y="106" fill="#e0f2fe" font-size="10" text-anchor="middle">A-SÄULE</text>
+
+    
+    <rect x="35" y="82" width="135" height="36" fill="url(#hatchDense)" stroke="#38bdf8" stroke-width="1.8" />
+    <rect x="170" y="56" width="22" height="88" fill="#0b2447" stroke="#e0f2fe" stroke-width="1.8" />
+    
+    
+    <rect x="192" y="68" width="33" height="20" fill="none" stroke="#facc15" stroke-width="1.5" />
+    <line x1="155" y1="78" x2="255" y2="78" stroke="#facc15" stroke-width="1.5" stroke-dasharray="6,2,1,2" />
+
+    <rect x="192" y="112" width="33" height="20" fill="none" stroke="#facc15" stroke-width="1.5" />
+    <line x1="155" y1="122" x2="255" y2="122" stroke="#facc15" stroke-width="1.5" stroke-dasharray="6,2,1,2" />
+
+    
+    <text x="35" y="64" fill="#facc15" font-size="9.5">TOLERANZAUSGLEICH ±4 mm</text>
+    <text x="35" y="142" fill="#38bdf8" font-size="9.5">SCHRAUBE M10 / 55 Nm</text>
+  </g>
+
+  
+  
+  
+  <g id="title-block" transform="translate(460, 625)">
+    
+    <rect x="0" y="0" width="704" height="190" fill="#081b36" stroke="#e0f2fe" stroke-width="2" />
+    
+    
+    <g font-size="10.5" fill="#e0f2fe">
+      <line x1="0" y1="22" x2="360" y2="22" stroke="#7dd3fc" stroke-width="1.2" />
+      <line x1="0" y1="44" x2="360" y2="44" stroke="#7dd3fc" stroke-width="0.8" />
+      <line x1="0" y1="66" x2="360" y2="66" stroke="#7dd3fc" stroke-width="0.8" />
+      <line x1="0" y1="88" x2="360" y2="88" stroke="#7dd3fc" stroke-width="0.8" />
+      <line x1="0" y1="110" x2="360" y2="110" stroke="#7dd3fc" stroke-width="0.8" />
+      <line x1="0" y1="132" x2="360" y2="132" stroke="#7dd3fc" stroke-width="0.8" />
+      <line x1="0" y1="154" x2="360" y2="154" stroke="#7dd3fc" stroke-width="0.8" />
+
+      
+      <line x1="35" y1="0" x2="35" y2="190" stroke="#7dd3fc" stroke-width="1" />
+      <line x1="230" y1="0" x2="230" y2="190" stroke="#7dd3fc" stroke-width="1" />
+      <line x1="270" y1="0" x2="270" y2="190" stroke="#7dd3fc" stroke-width="1" />
+
+      
+      <text x="17" y="15" text-anchor="middle" font-weight="bold" fill="#7dd3fc">POS</text>
+      <text x="42" y="15" font-weight="bold" fill="#7dd3fc">BENENNUNG</text>
+      <text x="250" y="15" text-anchor="middle" font-weight="bold" fill="#7dd3fc">ANZ</text>
+      <text x="278" y="15" font-weight="bold" fill="#7dd3fc">WERKSTOFF</text>
+
+      
+      <text x="17" y="37" text-anchor="middle">1</text><text x="42" y="37">COCKPIT-QUERTRÄGER (CCB)</text><text x="250" y="37" text-anchor="middle">1</text><text x="278" y="37">STAHL / MG</text>
+      <text x="17" y="59" text-anchor="middle">2</text><text x="42" y="59">INSTRUMENTENTAFEL-HÜLLE</text><text x="250" y="59" text-anchor="middle">1</text><text x="278" y="59">PC/ABS / TPU</text>
+      <text x="17" y="81" text-anchor="middle">3</text><text x="42" y="81">HVAC-KLIMAGERÄT KOMPLETT</text><text x="250" y="81" text-anchor="middle">1</text><text x="278" y="81">PP-TD20 / AL</text>
+      <text x="17" y="103" text-anchor="middle">4</text><text x="42" y="103">BEIFAHRER-AIRBAG (PAB)</text><text x="250" y="103" text-anchor="middle">1</text><text x="278" y="103">PA66 / STAHL</text>
+      <text x="17" y="125" text-anchor="middle">5</text><text x="42" y="125">LUFTKANALSYSTEM &amp; DÜSEN</text><text x="250" y="125" text-anchor="middle">1</text><text x="278" y="125">PP / EPDM</text>
+      <text x="17" y="147" text-anchor="middle">6</text><text x="42" y="147">HAUPT-KABELSATZ COCKPIT</text><text x="250" y="147" text-anchor="middle">1</text><text x="278" y="147">CU / PVC</text>
+      <text x="17" y="175" text-anchor="middle" fill="#7dd3fc">ISO</text><text x="42" y="175" fill="#7dd3fc">ALLGEMEINTOLERANZ: ISO 2768-mK</text>
+    </g>
+
+    
+    <g transform="translate(360, 0)" fill="#e0f2fe">
+      <line x1="0" y1="0" x2="0" y2="190" stroke="#e0f2fe" stroke-width="2" />
+      <line x1="0" y1="55" x2="344" y2="55" stroke="#7dd3fc" stroke-width="1.2" />
+      <line x1="0" y1="115" x2="344" y2="115" stroke="#7dd3fc" stroke-width="1.2" />
+      <line x1="0" y1="152" x2="344" y2="152" stroke="#7dd3fc" stroke-width="1" />
+      
+      
+      <line x1="115" y1="115" x2="115" y2="190" stroke="#7dd3fc" stroke-width="1" />
+      <line x1="230" y1="115" x2="230" y2="190" stroke="#7dd3fc" stroke-width="1" />
+
+      
+      <text x="12" y="20" font-size="10" fill="#7dd3fc">BAUGRUPPE / SYSTEM:</text>
+      <text x="12" y="42" font-size="16" font-weight="bold" letter-spacing="1">COCKPITMODUL (CPM ASSY)</text>
+
+      
+      <text x="12" y="73" font-size="10" fill="#7dd3fc">ZEICHNUNGS-NR. / PART-ID:</text>
+      <text x="12" y="98" font-size="15" font-weight="bold" fill="#38bdf8">CPM-MOD-9000-REV.D</text>
+
+      
+      <g transform="translate(275, 82)" stroke="#7dd3fc" stroke-width="1.2" fill="none">
+        <polygon points="0,-10 22,-5 22,5 0,10" />
+        <circle cx="38" cy="0" r="10" />
+        <circle cx="38" cy="0" r="5" />
+        <line x1="-6" y1="0" x2="54" y2="0" stroke-dasharray="6,2,1,2" />
+      </g>
+
+      
+      <text x="10" y="130" font-size="9" fill="#7dd3fc">MAßSTAB</text>
+      <text x="10" y="145" font-size="12" font-weight="bold">1:5 / 2:1</text>
+
+      <text x="125" y="130" font-size="9" fill="#7dd3fc">EINHEIT</text>
+      <text x="125" y="145" font-size="12" font-weight="bold">mm</text>
+
+      <text x="240" y="130" font-size="9" fill="#7dd3fc">DATUM</text>
+      <text x="240" y="145" font-size="12" font-weight="bold">2026-12-14</text>
+
+      
+      <text x="10" y="167" font-size="9" fill="#7dd3fc">GEWICHT</text>
+      <text x="10" y="182" font-size="11">34.6 kg</text>
+
+      <text x="125" y="167" font-size="9" fill="#7dd3fc">STATUS</text>
+      <text x="125" y="182" font-size="11" fill="#4ade80">FREIGEGEBEN</text>
+
+      <text x="240" y="167" font-size="9" fill="#7dd3fc">BLATT</text>
+      <text x="240" y="182" font-size="11">1 / 1</text>
+    </g>
+  </g>
+</svg>

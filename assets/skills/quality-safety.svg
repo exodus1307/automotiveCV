@@ -1,28 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" width="280" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+
   <defs>
-    <linearGradient id="bgGrad6" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#101824" />
-      <stop offset="100%" stop-color="#0b1018" />
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f151e"/>
+      <stop offset="100%" stop-color="#080c12"/>
     </linearGradient>
-    <filter id="glow6" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="2.5" result="blur" />
-      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="limeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d9f99d"/>
+      <stop offset="50%" stop-color="#bef264"/>
+      <stop offset="100%" stop-color="#84cc16"/>
+    </linearGradient>
+    <linearGradient id="slateGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="techGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#334155" stroke-width="0.5" stroke-opacity="0.35"/>
+    </pattern>
   </defs>
-  <rect width="280" height="160" rx="18" fill="url(#bgGrad6)" />
-  <rect x="1.5" y="1.5" width="277" height="157" rx="16.5" fill="none" stroke="#94a3b8" stroke-opacity="0.16" />
+  <rect width="320" height="180" rx="16" fill="url(#bgGrad)"/>
+  <rect width="320" height="180" rx="16" fill="url(#techGrid)"/>
+  <rect x="0.75" y="0.75" width="318.5" height="178.5" rx="15.25" fill="none" stroke="#334155" stroke-width="1" stroke-opacity="0.6"/>
 
+  <!-- Subtle Concentric Radar / Quality Tolerance Rings -->
+  <circle cx="160" cy="90" r="68" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="3 4"/>
+  <circle cx="160" cy="90" r="54" fill="none" stroke="#475569" stroke-width="0.8" opacity="0.6"/>
+
+  <!-- Left & Right Process Control Nodes (FMEA / 8D / Cp/Cpk) -->
+  <line x1="62" y1="126" x2="106" y2="126" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="62" cy="126" r="6.5" fill="url(#glassGrad)" stroke="url(#limeGrad)" stroke-width="2" filter="url(#softGlow)"/>
+  <circle cx="62" cy="126" r="2" fill="#bef264"/>
+
+  <line x1="214" y1="126" x2="258" y2="126" stroke="#64748b" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="258" cy="126" r="6.5" fill="url(#glassGrad)" stroke="url(#limeGrad)" stroke-width="2" filter="url(#softGlow)"/>
+  <circle cx="258" cy="126" r="2" fill="#bef264"/>
+
+  <!-- Top Sensor Nodes -->
+  <line x1="78" y1="56" x2="108" y2="56" stroke="#475569" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <circle cx="74" cy="56" r="3" fill="#64748b"/>
+  <line x1="212" y1="56" x2="242" y2="56" stroke="#475569" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <circle cx="246" cy="56" r="3" fill="#64748b"/>
+
+  <!-- Multi-layered Shield (PSCR & Product Safety) -->
+  <path d="M 160 28 L 210 47 L 210 92 C 210 124 188 144 160 154 C 132 144 110 124 110 92 L 110 47 Z" 
+        fill="url(#glassGrad)" stroke="url(#limeGrad)" stroke-width="2.5" stroke-linejoin="round" filter="url(#neonGlow)"/>
   
-  <line x1="62" y1="122" x2="92" y2="122" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" />
-  <circle cx="58" cy="122" r="5" fill="#162232" stroke="#c8e67a" stroke-width="2.2" />
+  <!-- Inner Precision Bevel Shield -->
+  <path d="M 160 37 L 201 53 L 201 91 C 201 118 183 135 160 144 C 137 135 119 118 119 91 L 119 53 Z" 
+        fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-opacity="0.7" stroke-linejoin="round"/>
 
-  <line x1="188" y1="122" x2="218" y2="122" stroke="#94a3b8" stroke-width="2.2" stroke-linecap="round" />
-  <circle cx="222" cy="122" r="5" fill="#162232" stroke="#c8e67a" stroke-width="2.2" />
-
-  
-  <path d="M 140 28 L 182 44 V 78 C 182 106 164 125 140 134 C 116 125 98 106 98 78 V 44 Z" fill="#162232" stroke="#c8e67a" stroke-width="2.5" stroke-linejoin="round" filter="url(#glow6)" />
-  <path d="M 140 36 L 174 49 V 77 C 174 100 160 116 140 124 C 120 116 106 100 106 77 V 49 Z" fill="none" stroke="#94a3b8" stroke-width="1.1" stroke-opacity="0.35" stroke-linejoin="round" />
-
-  
-  <path d="M 118 81 L 134 97 L 163 65" fill="none" stroke="#c8e67a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow6)" />
+  <!-- Verification Checkmark -->
+  <path d="M 140 92 L 154 106 L 182 76" fill="none" stroke="url(#limeGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#neonGlow)"/>
 </svg>

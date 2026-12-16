@@ -94,13 +94,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .site-header.is-scrolled { height: 64px; background: rgba(17,26,36,.96); border-color: rgba(var(--lime-rgb),.16); box-shadow: 0 8px 24px rgba(0,0,0,.14); backdrop-filter: blur(14px); }
 .header-flow { display: flex; min-width: 0; flex: 1 1 auto; align-items: center; gap: 26px; }
 .header-actions { display: flex; height: 100%; flex: 0 0 auto; align-items: center; gap: 10px; }
-.wordmark { position: relative; display: flex; min-width: 0; flex: 0 0 218px; align-items: center; gap: 10px; padding: 6px 12px 6px 6px; border: 1px solid rgba(var(--lime-rgb),.5); border-radius: 999px; background: rgba(255,255,255,.035); text-decoration: none; }
+.wordmark { position: relative; display: flex; min-width: 218px; max-width: 310px; flex: 0 1 auto; align-items: center; gap: 10px; padding: 6px 12px 6px 6px; border: 1px solid rgba(var(--lime-rgb),.5); border-radius: 999px; background: rgba(255,255,255,.035); text-decoration: none; }
 .wordmark::after { position: absolute; inset: -2px; border: 1px solid rgba(var(--lime-rgb),.45); border-radius: inherit; content: ""; opacity: 0; pointer-events: none; animation: header-flow-pulse 6s ease-out infinite; }
 .wordmark-mark { position: relative; display: block; overflow: hidden; width: 40px; height: 40px; flex: 0 0 40px; padding: 0; border: 1px solid #53616b; border-radius: 50%; background: #fff; color: inherit; text-decoration: none; cursor: pointer; transition: border-color .2s ease; }
 .wordmark-mark:hover { border-color: var(--lime); }
 .wordmark-mark:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
 .wordmark-photo { position: absolute; inset: 1px; display: block; width: calc(100% - 2px); height: calc(100% - 2px); border-radius: 50%; object-fit: cover; object-position: center 20%; }
-.wordmark-name { white-space: nowrap; font-family: var(--font-display); font-size: var(--text-sm); font-weight: 700; line-height: 1.2; letter-spacing: .01em; text-decoration: none; }
+.wordmark-name { min-width: 0; white-space: nowrap; font-family: var(--font-display); font-size: var(--text-sm); font-weight: 700; line-height: 1.2; letter-spacing: .01em; text-decoration: none; }
 .wordmark-name small { display: block; margin-top: 5px; color: #aab4bb; font-family: var(--font-body); font-size: var(--text-2xs); font-weight: 600; letter-spacing: .13em; }
 .navigation { position: relative; display: flex; min-width: 0; flex: 1 1 auto; align-items: center; justify-content: space-between; gap: 12px; }
 .navigation::before, .navigation a:not(:first-child)::before { position: absolute; top: 50%; height: 1px; background: rgba(var(--lime-rgb),.58); content: ""; pointer-events: none; }

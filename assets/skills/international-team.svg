@@ -1,44 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 160" width="280" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+
   <defs>
-    <linearGradient id="bgGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#101824" />
-      <stop offset="100%" stop-color="#0b1018" />
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f151e"/>
+      <stop offset="100%" stop-color="#080c12"/>
     </linearGradient>
-    <filter id="glow3" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="2.5" result="blur" />
-      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="limeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d9f99d"/>
+      <stop offset="50%" stop-color="#bef264"/>
+      <stop offset="100%" stop-color="#84cc16"/>
+    </linearGradient>
+    <linearGradient id="slateGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
     </filter>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="techGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#334155" stroke-width="0.5" stroke-opacity="0.35"/>
+    </pattern>
   </defs>
-  <rect width="280" height="160" rx="18" fill="url(#bgGrad3)" />
-  <rect x="1.5" y="1.5" width="277" height="157" rx="16.5" fill="none" stroke="#94a3b8" stroke-opacity="0.16" />
+  <rect width="320" height="180" rx="16" fill="url(#bgGrad)"/>
+  <rect width="320" height="180" rx="16" fill="url(#techGrid)"/>
+  <rect x="0.75" y="0.75" width="318.5" height="178.5" rx="15.25" fill="none" stroke="#334155" stroke-width="1" stroke-opacity="0.6"/>
 
+  <!-- Subtle Orbital Ring -->
+  <ellipse cx="160" cy="90" rx="108" ry="42" transform="rotate(-12 160 90)" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Connection Beams to Global Hubs (Germany, China, India, Customer) -->
+  <line x1="118" y1="74" x2="72" y2="52" stroke="url(#limeGrad)" stroke-width="2" filter="url(#softGlow)"/>
+  <line x1="202" y1="80" x2="248" y2="66" stroke="url(#limeGrad)" stroke-width="2" filter="url(#softGlow)"/>
+  <line x1="118" y1="108" x2="74" y2="132" stroke="url(#limeGrad)" stroke-width="2" filter="url(#softGlow)"/>
+  <line x1="200" y1="110" x2="246" y2="134" stroke="#94a3b8" stroke-width="1.8"/>
+
+  <!-- Central High-Tech Globe -->
+  <circle cx="160" cy="90" r="44" fill="url(#glassGrad)" stroke="url(#limeGrad)" stroke-width="2.4" filter="url(#neonGlow)"/>
+  <!-- Meridians & Parallels -->
+  <ellipse cx="160" cy="90" rx="20" ry="44" fill="none" stroke="#94a3b8" stroke-width="1.3"/>
+  <ellipse cx="160" cy="90" rx="34" ry="44" fill="none" stroke="#64748b" stroke-width="0.9" stroke-opacity="0.6"/>
+  <line x1="116" y1="90" x2="204" y2="90" stroke="#94a3b8" stroke-width="1.3"/>
+  <path d="M 122 68 Q 160 76 198 68" fill="none" stroke="#94a3b8" stroke-width="1.2"/>
+  <path d="M 122 112 Q 160 104 198 112" fill="none" stroke="#94a3b8" stroke-width="1.2"/>
   
-  <g stroke="#c8e67a" stroke-width="2" stroke-linecap="round" opacity="0.9">
-    <line x1="79" y1="53" x2="112" y2="66" />
-    <line x1="79" y1="111" x2="113" y2="96" />
-    <line x1="201" y1="68" x2="168" y2="75" />
-    <line x1="198" y1="114" x2="167" y2="98" />
+  <!-- Active surface coordinates on globe -->
+  <circle cx="148" cy="72" r="2.5" fill="#bef264"/>
+  <circle cx="176" cy="84" r="2.5" fill="#bef264"/>
+  <circle cx="168" cy="102" r="2.5" fill="#bef264"/>
+
+  <!-- Hub 1: Top-Left (Germany / HQ) -->
+  <g transform="translate(72, 52)">
+    <circle cx="0" cy="0" r="14" fill="url(#glassGrad)" stroke="url(#limeGrad)" stroke-width="2.2" filter="url(#softGlow)"/>
+    <circle cx="0" cy="0" r="5" fill="#bef264"/>
   </g>
 
-  
-  <g transform="translate(140, 80)">
-    <circle cx="0" cy="0" r="38" fill="#162232" stroke="#c8e67a" stroke-width="2.5" filter="url(#glow3)" />
-    <ellipse cx="0" cy="0" rx="17" ry="38" fill="none" stroke="#94a3b8" stroke-width="1.8" />
-    <line x1="-38" y1="0" x2="38" y2="0" stroke="#94a3b8" stroke-width="1.8" />
-    <path d="M -31 -20 Q 0 -13 31 -20" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" />
-    <path d="M -31 20 Q 0 13 31 20" fill="none" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round" />
+  <!-- Hub 2: Top-Right (China R&D) -->
+  <g transform="translate(248, 66)">
+    <circle cx="0" cy="0" r="14" fill="url(#glassGrad)" stroke="url(#limeGrad)" stroke-width="2.2" filter="url(#softGlow)"/>
+    <circle cx="0" cy="0" r="5" fill="#bef264"/>
   </g>
 
-  
-  <circle cx="68" cy="48" r="11" fill="#162232" stroke="#c8e67a" stroke-width="2.3" />
-  <circle cx="68" cy="48" r="3.5" fill="#c8e67a" />
+  <!-- Hub 3: Bottom-Left (India Engineering) -->
+  <g transform="translate(74, 132)">
+    <circle cx="0" cy="0" r="14" fill="url(#glassGrad)" stroke="#94a3b8" stroke-width="2"/>
+    <circle cx="0" cy="0" r="5" fill="#bef264" filter="url(#softGlow)"/>
+  </g>
 
-  <circle cx="68" cy="116" r="11" fill="#162232" stroke="#94a3b8" stroke-width="2.2" />
-  <circle cx="68" cy="116" r="3.5" fill="#c8e67a" />
-
-  <circle cx="212" cy="65" r="11" fill="#162232" stroke="#c8e67a" stroke-width="2.3" />
-  <circle cx="212" cy="65" r="3.5" fill="#c8e67a" />
-
-  <circle cx="208" cy="118" r="9.5" fill="#162232" stroke="#94a3b8" stroke-width="2.2" />
-  <circle cx="208" cy="118" r="3" fill="#94a3b8" />
+  <!-- Hub 4: Bottom-Right (Supplier / Customer Interface) -->
+  <g transform="translate(246, 134)">
+    <circle cx="0" cy="0" r="13" fill="url(#glassGrad)" stroke="#94a3b8" stroke-width="2"/>
+    <circle cx="0" cy="0" r="4.5" fill="#cbd5e1"/>
+  </g>
 </svg>

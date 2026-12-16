@@ -401,6 +401,8 @@ if (navigation && siteHeader) {
 
 const translations = {
   en: {
+    person_name: "Semen Brik",
+    degree_title: "M. Eng.",
     page_title: "M. Eng. Semen Brik — Automotive Engineering &amp; Leadership",
     page_description: "M. Eng. Semen Brik — Product Engineering Air Vent team lead and technical project manager with experience in international automotive development, product safety and leadership.",
     og_title: "M. Eng. Semen Brik — Automotive Engineering & Leadership",
@@ -697,13 +699,15 @@ const translations = {
     footer_back_to_top: "Back to top ↑",
   },
   ru: {
-    page_title: "M. Eng. Semen Brik — Автомобильная инженерия и руководство",
-    page_description: "M. Eng. Semen Brik — руководитель команды Product Engineering Air Vent и технический менеджер проектов с опытом международной автомобильной разработки, безопасности продукции и управления.",
-    og_title: "M. Eng. Semen Brik — автомобильная инженерия и руководство",
+    person_name: "Семён Семёнович Брик",
+    degree_title: "Магистр инженерии",
+    page_title: "Магистр инженерии Семён Семёнович Брик — Автомобильная инженерия и руководство",
+    page_description: "Магистр инженерии Семён Семёнович Брик — руководитель команды Product Engineering Air Vent и технический менеджер проектов с опытом международной автомобильной разработки, безопасности продукции и управления.",
+    og_title: "Магистр инженерии Семён Семёнович Брик — автомобильная инженерия и руководство",
     og_description: "Сложная разработка автомобилей. Чёткое руководство. Надёжный результат.",
     wordmark_tagline: "АВТОМОБИЛЬНАЯ ИНЖЕНЕРИЯ",
     skip_link: "Перейти к содержимому",
-    aria_logo_home: "M. Eng. Semen Brik — на главную",
+    aria_logo_home: "Магистр инженерии Семён Семёнович Брик — на главную",
     aria_primary_navigation: "Основная навигация",
     ui_language: "Выбрать язык",
     ui_palette: "Выбрать акцентный цвет",
@@ -752,10 +756,10 @@ const translations = {
     proof_5: "Патентная заявка<br>DE102021123956A1",
     profile_label: "01 / ПРОФИЛЬ",
     profile_title: "Понимать технику.<br><span>Вести команды.</span>",
-    profile_lead: "Я — <strong>M. Eng. Semen Brik</strong>, технический руководитель проектов и тимлидер с более чем двенадцатилетним опытом в международной автомобильной разработке.",
+    profile_lead: "Я — <strong>Магистр инженерии Семён Семёнович Брик</strong>, технический руководитель проектов и тимлидер с более чем двенадцатилетним опытом в международной автомобильной разработке.",
     profile_text1: "В компаниях-поставщиках уровня Tier 1 и в OEM-среде я руковожу сложными проектами по разработке интерьеров, воздуховодов, кокпитов и передних модулей — от привлечения заказа до серийного производства (SOP). Я сочетаю глубокую инженерную экспертизу с чётким управлением проектами, обеспечением безопасности продукции и фокусом на главном.",
     profile_text2: "Моя сильная сторона — вносить ясность, когда вместе работают специалисты разных направлений, поставщики и площадки. Так сложные требования превращаются в надёжные решения, а международные команды достигают высоких результатов.",
-    hero_portrait_alt: "Портрет M. Eng. Semen Brik",
+    hero_portrait_alt: "Портрет магистра инженерии Семёна Семёновича Брика",
     hero_profile_badge: "ПРОФИЛЬ · АВТОМОБИЛЬНАЯ ИНЖЕНЕРИЯ",
     hero_profile_role: "ИНЖЕНЕРНОЕ ЛИДЕРСТВО · РАЗРАБОТКА ПРОДУКТА",
     aria_experience_statistics: "Опыт в цифрах",
@@ -905,9 +909,9 @@ const translations = {
     contact_text: "Ищете технического руководителя, специалиста с опытом в автомобильной отрасли или свежий взгляд на следующий проект разработки? Буду рад обсудить сотрудничество.",
     contact_button: "Связаться",
     contact_location: "74321 Битигхайм-Биссинген, Германия",
-    social_linkedin_profile: "Открыть профиль M. Eng. Semen Brik в LinkedIn",
-    social_xing_profile: "Открыть профиль M. Eng. Semen Brik в XING",
-    social_whatsapp_chat: "Открыть чат в WhatsApp с M. Eng. Semen Brik",
+    social_linkedin_profile: "Открыть профиль магистра инженерии Семёна Семёновича Брика в LinkedIn",
+    social_xing_profile: "Открыть профиль магистра инженерии Семёна Семёновича Брика в XING",
+    social_whatsapp_chat: "Открыть чат в WhatsApp с магистром инженерии Семёном Семёновичем Брик",
     testimonials_label: "04 / ЦИТАТЫ ИЗ РЕКОМЕНДАТЕЛЬНЫХ ПИСЕМ",
     testimonials_title: "Как выглядит<br><span>эффективное сотрудничество.</span>",
     testimonial_1: "Надёжность и самостоятельность даже при высокой нагрузке: сложные задачи последовательно превращаются в устойчивые решения.",
@@ -1001,6 +1005,16 @@ function applyLanguage(language) {
   document.documentElement.lang = activeLanguage;
   updateCurrentDateTime();
   const dictionary = activeLanguage === "de" ? null : translations[activeLanguage];
+
+  document.querySelectorAll("[data-i18n-degree]").forEach((element) => {
+    const key = element.dataset.i18nDegree;
+    element.textContent = dictionary && dictionary[key] ? dictionary[key] : "M. Eng.";
+  });
+
+  document.querySelectorAll("[data-i18n-name]").forEach((element) => {
+    const key = element.dataset.i18nName;
+    element.textContent = dictionary && dictionary[key] ? dictionary[key] : "Semen Brik";
+  });
 
   document.querySelectorAll("[data-i18n]").forEach((element) => {
     const key = element.dataset.i18n;

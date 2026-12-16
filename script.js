@@ -3,15 +3,297 @@ const navigation = document.querySelector("#primary-navigation");
 const currentYear = document.querySelector("#current-year");
 const themeToggle = document.querySelector(".theme-toggle");
 const themeColor = document.querySelector('meta[name="theme-color"]');
-const themeStorageKey = "semen-brik-theme";
 const languageSelect = document.querySelector("#language-select");
 const languageStorageKey = "semen-brik-language";
 const paletteSelect = document.querySelector("#palette-select");
+const defaultPalette = "sky";
 const siteHeader = document.querySelector(".site-header");
 const currentDateTime = document.querySelector("#current-datetime");
 
 if (currentYear) {
   currentYear.textContent = String(new Date().getFullYear());
+}
+
+const blueprintComparisonCanvases = document.querySelectorAll("[data-blueprint-comparison]");
+
+if (blueprintComparisonCanvases.length) {
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  blueprintComparisonCanvases.forEach((canvas) => {
+    const slider = canvas.querySelector(".blueprint-comparison-slider");
+    if (!(slider instanceof HTMLInputElement)) {
+      return;
+    }
+
+    let position = Number(slider.value);
+    if (!Number.isFinite(position)) {
+      position = 50;
+    }
+    let direction = 1;
+    let lastInteraction = 0;
+    let lastFrameTime = 0;
+    let animationFrame = 0;
+    let isPointerDown = false;
+
+    const setPosition = (nextPosition) => {
+      position = Math.min(100, Math.max(0, nextPosition));
+      canvas.style.setProperty("--blueprint-position", `${position}%`);
+      slider.value = position.toFixed(2);
+    };
+
+    const recordInteraction = () => {
+      lastInteraction = performance.now() + 5000;
+    };
+
+    const handleInput = () => {
+      const nextPosition = Number(slider.value);
+      if (Number.isFinite(nextPosition)) {
+        setPosition(nextPosition);
+      }
+      recordInteraction();
+    };
+
+    const handlePointerDown = () => {
+      isPointerDown = true;
+      recordInteraction();
+    };
+
+    const handlePointerEnd = () => {
+      if (!isPointerDown) {
+        return;
+      }
+      isPointerDown = false;
+      recordInteraction();
+    };
+
+    slider.addEventListener("input", handleInput);
+    slider.addEventListener("pointerdown", handlePointerDown);
+    slider.addEventListener("keydown", recordInteraction);
+    slider.addEventListener("change", recordInteraction);
+    window.addEventListener("pointerup", handlePointerEnd);
+    window.addEventListener("pointercancel", handlePointerEnd);
+    window.addEventListener("blur", handlePointerEnd);
+
+    setPosition(position);
+
+    const animate = (time) => {
+      if (lastFrameTime === 0) {
+        lastFrameTime = time;
+      }
+      const elapsed = Math.min((time - lastFrameTime) / 1000, 0.05);
+      lastFrameTime = time;
+
+      if (!isPointerDown && time >= lastInteraction) {
+        position += direction * elapsed * 20;
+        if (position >= 100) {
+          position = 100;
+          direction = -1;
+        } else if (position <= 0) {
+          position = 0;
+          direction = 1;
+        }
+        setPosition(position);
+      }
+
+      animationFrame = window.requestAnimationFrame(animate);
+    };
+
+    const startAnimation = () => {
+      if (!reducedMotion.matches && animationFrame === 0) {
+        lastFrameTime = 0;
+        animationFrame = window.requestAnimationFrame(animate);
+      }
+    };
+
+    const stopAnimation = () => {
+      if (animationFrame !== 0) {
+        window.cancelAnimationFrame(animationFrame);
+        animationFrame = 0;
+      }
+    };
+
+    reducedMotion.addEventListener("change", () => {
+      if (reducedMotion.matches) {
+        stopAnimation();
+      } else {
+        startAnimation();
+      }
+    });
+    startAnimation();
+  });
+}
+
+const blueprintMarkers = document.querySelectorAll(".blueprint-marker");
+
+if (blueprintMarkers.length) {
+  const closeBlueprintMarkers = (except = null) => {
+    blueprintMarkers.forEach((marker) => {
+      if (marker === except) {
+        return;
+      }
+
+      marker.classList.remove("is-open");
+      marker.setAttribute("aria-expanded", "false");
+    });
+  };
+
+  blueprintMarkers.forEach((marker) => {
+    marker.addEventListener("pointerenter", () => closeBlueprintMarkers(marker));
+    marker.addEventListener("focus", () => closeBlueprintMarkers(marker));
+    marker.addEventListener("click", () => {
+      const shouldOpen = marker.getAttribute("aria-expanded") !== "true";
+      closeBlueprintMarkers();
+      marker.classList.toggle("is-open", shouldOpen);
+      marker.setAttribute("aria-expanded", String(shouldOpen));
+    });
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!(event.target instanceof Element) || !event.target.closest(".blueprint-marker")) {
+      closeBlueprintMarkers();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      closeBlueprintMarkers();
+    }
+  });
+}
+
+const careerComponentPreviewImages = document.querySelectorAll(
+  '.career-component-preview img[src^="assets/crops/"]',
+);
+
+if (careerComponentPreviewImages.length) {
+  const careerComponentZoomRegion = (sourceImage) => {
+    const values = (sourceImage.dataset.zoomRegion || "").split(",").map(Number);
+    if (values.length !== 4 || values.some((value) => !Number.isFinite(value))) {
+      console.error("Invalid career component zoom region:", sourceImage);
+      return null;
+    }
+
+    const [x, y, width, height] = values;
+    if (x < 0 || y < 0 || width <= 0 || height <= 0 || x + width > 1 || y + height > 1) {
+      console.error("Career component zoom region is outside the source image:", sourceImage);
+      return null;
+    }
+    return { x, y, width, height };
+  };
+
+  const careerComponentThumbnailCrop = (sourceImage, thumbnail, region) => {
+    const { naturalWidth, naturalHeight } = sourceImage;
+    if (!naturalWidth || !naturalHeight) {
+      return;
+    }
+
+    const thumbnailWidth = thumbnail.clientWidth;
+    const thumbnailHeight = thumbnail.clientHeight;
+    const scale = Math.min(
+      thumbnailWidth / (naturalWidth * region.width),
+      thumbnailHeight / (naturalHeight * region.height),
+    );
+    const imageWidth = naturalWidth * scale;
+    const imageHeight = naturalHeight * scale;
+    sourceImage.style.position = "absolute";
+    sourceImage.style.width = `${imageWidth}px`;
+    sourceImage.style.height = `${imageHeight}px`;
+    sourceImage.style.maxWidth = "none";
+    sourceImage.style.left = `${(thumbnailWidth - region.width * imageWidth) / 2 - region.x * imageWidth}px`;
+    sourceImage.style.top = `${(thumbnailHeight - region.height * imageHeight) / 2 - region.y * imageHeight}px`;
+    sourceImage.style.clipPath = `inset(${region.y * 100}% ${(1 - region.x - region.width) * 100}% ${(1 - region.y - region.height) * 100}% ${region.x * 100}%)`;
+  };
+
+  const careerComponentZoom = document.createElement("div");
+  careerComponentZoom.className = "blueprint-marker-preview career-component-zoom";
+  careerComponentZoom.setAttribute("aria-hidden", "true");
+
+  const careerComponentZoomViewport = document.createElement("div");
+  careerComponentZoomViewport.className = "career-component-zoom-viewport";
+  const careerComponentZoomImage = document.createElement("img");
+  careerComponentZoomViewport.appendChild(careerComponentZoomImage);
+  careerComponentZoom.appendChild(careerComponentZoomViewport);
+  document.body.appendChild(careerComponentZoom);
+
+  const showCareerComponentZoom = (sourceImage, region) => {
+    if (!sourceImage.naturalWidth || !sourceImage.naturalHeight) {
+      console.error("Career component preview image has not loaded:", sourceImage);
+      return;
+    }
+
+    careerComponentZoomImage.src = sourceImage.currentSrc || sourceImage.src;
+    const anchor = sourceImage.getBoundingClientRect();
+    const viewportWidth = document.documentElement.clientWidth;
+    const viewportHeight = window.innerHeight;
+    const margin = Math.min(36, viewportWidth / 2);
+    const gap = 8;
+    const width = Math.max(1, Math.min(320, window.innerWidth - 72));
+    const contentWidth = Math.max(0, width - 8);
+    const imageWidth = contentWidth / region.width;
+    const imageHeight = imageWidth * sourceImage.naturalHeight / sourceImage.naturalWidth;
+    const contentHeight = imageHeight * region.height;
+    const height = contentHeight + 8;
+    const fitsRight = anchor.right + gap + width <= viewportWidth - margin;
+    const fitsLeft = anchor.left - gap - width >= margin;
+    let left = fitsRight
+      ? anchor.right + gap
+      : fitsLeft
+        ? anchor.left - width - gap
+        : anchor.left + (anchor.width - width) / 2;
+    left = Math.max(margin, Math.min(left, viewportWidth - width - margin));
+    const top = Math.max(
+      margin,
+      Math.min(anchor.top + (anchor.height - height) / 2, viewportHeight - height - margin),
+    );
+
+    careerComponentZoom.style.left = `${left}px`;
+    careerComponentZoom.style.top = `${top}px`;
+    careerComponentZoom.style.width = `${width}px`;
+    careerComponentZoom.style.height = `${height}px`;
+    careerComponentZoomViewport.style.width = `${contentWidth}px`;
+    careerComponentZoomViewport.style.height = `${contentHeight}px`;
+    careerComponentZoomImage.style.left = `${-region.x * imageWidth}px`;
+    careerComponentZoomImage.style.top = `${-region.y * imageHeight}px`;
+    careerComponentZoomImage.style.width = `${imageWidth}px`;
+    careerComponentZoomImage.style.height = `${imageHeight}px`;
+    careerComponentZoom.setAttribute("aria-hidden", "false");
+    careerComponentZoom.classList.add("is-visible");
+  };
+  const hideCareerComponentZoom = (preview = null) => {
+    if (preview && preview.matches(":hover, :focus")) {
+      return;
+    }
+
+    careerComponentZoom.setAttribute("aria-hidden", "true");
+    careerComponentZoom.classList.remove("is-visible");
+  };
+
+  careerComponentPreviewImages.forEach((sourceImage) => {
+    const preview = sourceImage.closest(".career-component-preview");
+    const thumbnail = sourceImage.closest(".career-component-thumb");
+    const region = careerComponentZoomRegion(sourceImage);
+    if (!preview || !thumbnail || !region) {
+      return;
+    }
+
+    const updateThumbnailCrop = () => careerComponentThumbnailCrop(sourceImage, thumbnail, region);
+    sourceImage.addEventListener("load", updateThumbnailCrop, { once: true });
+    if (sourceImage.complete && sourceImage.naturalWidth) {
+      updateThumbnailCrop();
+    }
+
+    preview.tabIndex = 0;
+    preview.addEventListener("pointerenter", () => showCareerComponentZoom(sourceImage, region));
+    preview.addEventListener("pointerleave", () => hideCareerComponentZoom(preview));
+    preview.addEventListener("focus", () => showCareerComponentZoom(sourceImage, region));
+    preview.addEventListener("blur", () => hideCareerComponentZoom(preview));
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      hideCareerComponentZoom();
+    }
+  });
 }
 
 function updateCurrentDateTime() {
@@ -28,8 +310,7 @@ function updateCurrentDateTime() {
 }
 
 if (themeToggle) {
-  const savedTheme = window.localStorage.getItem(themeStorageKey);
-  const initialTheme = savedTheme === "dark" ? "dark" : "light";
+  const initialTheme = document.documentElement.dataset.theme === "dark" ? "dark" : "light";
 
   document.documentElement.dataset.theme = initialTheme;
   themeToggle.setAttribute("aria-pressed", String(initialTheme === "dark"));
@@ -42,7 +323,6 @@ if (themeToggle) {
     document.documentElement.dataset.theme = nextTheme;
     themeToggle.setAttribute("aria-pressed", String(nextTheme === "dark"));
     updateThemeToggleLabel();
-    window.localStorage.setItem(themeStorageKey, nextTheme);
     if (themeColor) {
       themeColor.setAttribute("content", nextTheme === "dark" ? "#17212b" : "#111a24");
     }
@@ -131,6 +411,7 @@ const translations = {
     aria_primary_navigation: "Primary navigation",
     ui_language: "Choose language",
     ui_palette: "Choose accent color",
+    palette_select_prompt: "Choose a color",
     theme_to_dark: "Switch to dark theme",
     theme_to_light: "Switch to light theme",
     theme_toggle_title: "Toggle color theme",
@@ -209,10 +490,30 @@ const translations = {
     expertise_card_6_detail: "RFQ · COST ENGINEERING · DESIGN REVIEW",
     blueprint_interior: "Interior",
     blueprint_exterior: "Exterior",
+    vehicle_systems_title: "VEHICLE SYSTEM<br>COMPETENCIES",
+    vehicle_system_lower_body: "Lower Body Systems",
+    vehicle_system_interior: "Interior Systems",
+    vehicle_system_greenhouse: "Headliner Module / Greenhouse",
+    vehicle_system_emobility: "E-Mobility Systems",
+    vehicle_system_thermal: "Thermal Management",
+    vehicle_system_integration: "Vehicle Integration",
+    vehicle_system_supplier: "Supplier Industrialization",
+    vehicle_system_program: "Program Leadership",
     blueprint_kicker: "AI · X-RAY VIEW",
     blueprint_interior_aria: "X-ray view of the vehicle interior",
     blueprint_exterior_aria: "X-ray view of the vehicle exterior structure",
+    blueprint_interior_slider_aria: "Slide to compare the interior X-ray and full view",
+    blueprint_exterior_slider_aria: "Slide to compare the exterior X-ray and full view",
     component_cockpit: "Cockpit",
+    component_headliner_roof: "Headliner / Roof Systems",
+    component_apillar_trims: "A-Pillar Trims",
+    component_cpillar_trims: "C-Pillar Trims",
+    component_cockpit_instrument_panel: "Cockpit / Instrument Panel",
+    component_interior_trim_systems: "Interior Trim Systems",
+    component_air_vent_systems: "Air Vent Systems",
+    component_underbody_panels: "Underbody Panels",
+    component_front_end_module: "Front-End Module",
+    component_charge_port: "Charge Port",
     component_air_vent: "Air vent",
     component_air_grill_shutter: "Active grille shutter",
     component_thermal_front_end: "Thermal front end",
@@ -220,7 +521,13 @@ const translations = {
     component_interior_trim: "Interior trim",
     component_thermal: "Thermal system",
     component_grille: "Radiator grille",
-    blueprint_status: "ANALYZED",
+    blueprint_layer_legend: "Experience layers",
+    blueprint_layer_code_engineering: "E",
+    blueprint_layer_code_middle: "M",
+    blueprint_layer_code_series: "L",
+    blueprint_layer_engineering: "Engineering",
+    blueprint_layer_industrialization: "Manufacturing",
+    blueprint_layer_series: "SOP & Launch Support",
     aria_rating_scale: "Rating scale",
     rating_scale_label: "Rating on a five-point scale",
     rating_column_group: "Group",
@@ -400,6 +707,7 @@ const translations = {
     aria_primary_navigation: "Основная навигация",
     ui_language: "Выбрать язык",
     ui_palette: "Выбрать акцентный цвет",
+    palette_select_prompt: "Выбор цвета",
     theme_to_dark: "Включить тёмную тему",
     theme_to_light: "Включить светлую тему",
     theme_toggle_title: "Переключить цветовую тему",
@@ -478,10 +786,30 @@ const translations = {
     expertise_card_6_detail: "RFQ · COST ENGINEERING · DESIGN REVIEW",
     blueprint_interior: "Интерьер",
     blueprint_exterior: "Экстерьер",
+    vehicle_systems_title: "СИСТЕМЫ И<br>КОМПЕТЕНЦИИ АВТОМОБИЛЯ",
+    vehicle_system_lower_body: "Системы кузова",
+    vehicle_system_interior: "Системы интерьера",
+    vehicle_system_greenhouse: "Модуль обивки потолка / остекление и крыша",
+    vehicle_system_emobility: "Системы электромобильности",
+    vehicle_system_thermal: "Термоменеджмент",
+    vehicle_system_integration: "Интеграция автомобиля",
+    vehicle_system_supplier: "Индустриализация поставщиков",
+    vehicle_system_program: "Руководство программами",
     blueprint_kicker: "ИИ · РЕНТГЕНОВСКИЙ ВИД",
     blueprint_interior_aria: "Рентгеновское изображение салона автомобиля",
     blueprint_exterior_aria: "Рентгеновское изображение внешней структуры автомобиля",
+    blueprint_interior_slider_aria: "Сравнение рентгеновского и обычного изображения салона",
+    blueprint_exterior_slider_aria: "Сравнение рентгеновского и обычного изображения кузова",
     component_cockpit: "Кокпит",
+    component_headliner_roof: "Системы потолочной обивки и крыши",
+    component_apillar_trims: "Облицовки передних стоек",
+    component_cpillar_trims: "Облицовки задних стоек",
+    component_cockpit_instrument_panel: "Кокпит / панель приборов",
+    component_interior_trim_systems: "Системы отделки интерьера",
+    component_air_vent_systems: "Системы вентиляционных дефлекторов",
+    component_underbody_panels: "Панели днища",
+    component_front_end_module: "Передний модуль",
+    component_charge_port: "Зарядный порт",
     component_air_vent: "Дефлектор",
     component_air_grill_shutter: "Активные жалюзи решётки радиатора",
     component_thermal_front_end: "Тепловой передний модуль",
@@ -489,7 +817,13 @@ const translations = {
     component_interior_trim: "Облицовка интерьера",
     component_thermal: "Тепловая система",
     component_grille: "Решётка радиатора",
-    blueprint_status: "АНАЛИЗИРОВАНО",
+    blueprint_layer_legend: "Области опыта",
+    blueprint_layer_code_engineering: "E",
+    blueprint_layer_code_middle: "M",
+    blueprint_layer_code_series: "L",
+    blueprint_layer_engineering: "Инжиниринг",
+    blueprint_layer_industrialization: "Производство",
+    blueprint_layer_series: "SOP и поддержка запуска",
     aria_rating_scale: "Шкала оценки",
     rating_scale_label: "Оценка по пятибалльной шкале",
     rating_column_group: "Группа",
@@ -906,11 +1240,11 @@ if (languageSelect) {
   });
 }
 
-document.documentElement.dataset.palette = "sky";
+document.documentElement.dataset.palette = defaultPalette;
 if (paletteSelect) {
-  paletteSelect.value = "sky";
+  paletteSelect.value = "";
   paletteSelect.addEventListener("change", () => {
-    const palette = paletteSelect.value;
+    const palette = paletteSelect.value || defaultPalette;
     document.documentElement.dataset.palette = palette;
   });
 }
